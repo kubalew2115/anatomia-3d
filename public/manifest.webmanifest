@@ -1,0 +1,26 @@
+{
+  "name": "Anatomia 3D · Atlas interaktywny",
+  "short_name": "Anatomia 3D",
+  "description": "Interaktywny atlas anatomii człowieka z modelami 3D i quizami.",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fff6f3",
+  "theme_color": "#fff0ee",
+  "icons": [
+    {
+      "src": "./icons/atlas-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/atlas-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,4106 @@
+{
+  "czaszka": {
+    "file": "models/czaszka.glb",
+    "items": [
+      {
+        "group": "Mózgoczaszka",
+        "location": "Czoło i górna ściana oczodołów.",
+        "anatomy": "Łuska, części oczodołowe i część nosowa.",
+        "functionText": "Osłania płaty czołowe i współtworzy oczodoły.",
+        "level": 0,
+        "name": "Kość czołowa",
+        "latin": "Os frontale",
+        "id": "czaszka-frontal-bone",
+        "source": "frontal bone",
+        "meshes": [
+          {
+            "name": "Frontal bone",
+            "fma": "FMA52734",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "group": "Mózgoczaszka",
+        "location": "Sklepienie i boczna ściana czaszki.",
+        "anatomy": "Kość płaska połączona m.in. szwem strzałkowym z kością strony przeciwnej.",
+        "functionText": "Chroni górno-boczną część mózgowia.",
+        "level": 0,
+        "side": "left",
+        "baseName": "Kość ciemieniowa",
+        "baseLatin": "Os parietale",
+        "name": "Kość ciemieniowa lewa",
+        "latin": "Os parietale sinistrum",
+        "id": "czaszka-left-parietal-bone",
+        "source": "left parietal bone",
+        "meshes": [
+          {
+            "name": "Left parietal bone",
+            "fma": "FMA52789",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "group": "Mózgoczaszka",
+        "location": "Sklepienie i boczna ściana czaszki.",
+        "anatomy": "Kość płaska połączona m.in. szwem strzałkowym z kością strony przeciwnej.",
+        "functionText": "Chroni górno-boczną część mózgowia.",
+        "level": 0,
+        "side": "right",
+        "baseName": "Kość ciemieniowa",
+        "baseLatin": "Os parietale",
+        "name": "Kość ciemieniowa prawa",
+        "latin": "Os parietale dextrum",
+        "id": "czaszka-right-parietal-bone",
+        "source": "right parietal bone",
+        "meshes": [
+          {
+            "name": "Right parietal bone",
+            "fma": "FMA52788",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "group": "Mózgoczaszka",
+        "location": "Bok i podstawa czaszki, wokół ucha.",
+        "anatomy": "Części łuskowa, skalista i bębenkowa oraz wyrostki sutkowaty i rylcowaty.",
+        "functionText": "Zawiera struktury słuchu i równowagi oraz tworzy panewkę stawu skroniowo-żuchwowego.",
+        "level": 0,
+        "side": "left",
+        "baseName": "Kość skroniowa",
+        "baseLatin": "Os temporale",
+        "name": "Kość skroniowa lewa",
+        "latin": "Os temporale sinistrum",
+        "id": "czaszka-left-temporal-bone",
+        "source": "left temporal bone",
+        "meshes": [
+          {
+            "name": "Left temporal bone",
+            "fma": "FMA52739",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "group": "Mózgoczaszka",
+        "location": "Bok i podstawa czaszki, wokół ucha.",
+        "anatomy": "Części łuskowa, skalista i bębenkowa oraz wyrostki sutkowaty i rylcowaty.",
+        "functionText": "Zawiera struktury słuchu i równowagi oraz tworzy panewkę stawu skroniowo-żuchwowego.",
+        "level": 0,
+        "side": "right",
+        "baseName": "Kość skroniowa",
+        "baseLatin": "Os temporale",
+        "name": "Kość skroniowa prawa",
+        "latin": "Os temporale dextrum",
+        "id": "czaszka-right-temporal-bone",
+        "source": "right temporal bone",
+        "meshes": [
+          {
+            "name": "Right temporal bone",
+            "fma": "FMA52738",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "group": "Mózgoczaszka",
+        "location": "Tył i dolna część czaszki.",
+        "anatomy": "Otwór wielki, łuska i kłykcie potyliczne.",
+        "functionText": "Osłania mózgowie i łączy czaszkę z kręgiem szczytowym.",
+        "level": 0,
+        "name": "Kość potyliczna",
+        "latin": "Os occipitale",
+        "id": "czaszka-occipital-bone",
+        "source": "occipital bone",
+        "meshes": [
+          {
+            "name": "Occipital bone",
+            "fma": "FMA52735",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "group": "Mózgoczaszka",
+        "location": "Środkowa część podstawy czaszki.",
+        "anatomy": "Trzon z siodłem tureckim, skrzydła większe i mniejsze oraz wyrostki skrzydłowate.",
+        "functionText": "Współtworzy podstawę czaszki i oczodoły. Dół przysadki mieści przysadkę.",
+        "level": 0,
+        "name": "Kość klinowa",
+        "latin": "Os sphenoidale",
+        "id": "czaszka-sphenoid-bone",
+        "source": "sphenoid bone",
+        "meshes": [
+          {
+            "name": "Sphenoid bone",
+            "fma": "FMA52736",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "group": "Mózgoczaszka",
+        "location": "Między oczodołami u góry jamy nosowej.",
+        "anatomy": "Blaszka sitowa i pionowa oraz dwa błędniki sitowe.",
+        "functionText": "Współtworzy oczodół i przegrodę nosa. Przez blaszkę sitową przechodzą nici węchowe.",
+        "level": 2,
+        "name": "Kość sitowa",
+        "latin": "Os ethmoidale",
+        "id": "czaszka-ethmoid-bone",
+        "source": "ethmoid bone",
+        "meshes": [
+          {
+            "name": "Ethmoid",
+            "fma": "FMA52740",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "group": "Twarzoczaszka",
+        "location": "Nasada i górna część grzbietu nosa.",
+        "anatomy": "Mała, parzysta blaszka kostna.",
+        "functionText": "Buduje kostne podparcie grzbietu nosa.",
+        "level": 1,
+        "side": "left",
+        "baseName": "Kość nosowa",
+        "baseLatin": "Os nasale",
+        "name": "Kość nosowa lewa",
+        "latin": "Os nasale sinistrum",
+        "id": "czaszka-left-nasal-bone",
+        "source": "left nasal bone",
+        "meshes": [
+          {
+            "name": "Left nasal bone",
+            "fma": "FMA53648",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "group": "Twarzoczaszka",
+        "location": "Nasada i górna część grzbietu nosa.",
+        "anatomy": "Mała, parzysta blaszka kostna.",
+        "functionText": "Buduje kostne podparcie grzbietu nosa.",
+        "level": 1,
+        "side": "right",
+        "baseName": "Kość nosowa",
+        "baseLatin": "Os nasale",
+        "name": "Kość nosowa prawa",
+        "latin": "Os nasale dextrum",
+        "id": "czaszka-right-nasal-bone",
+        "source": "right nasal bone",
+        "meshes": [
+          {
+            "name": "Right nasal bone",
+            "fma": "FMA53647",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "group": "Twarzoczaszka",
+        "location": "Boczna część twarzy pod oczodołem.",
+        "anatomy": "Kość z wyrostkami czołowym i skroniowym.",
+        "functionText": "Kształtuje policzek, oczodół i łuk jarzmowy.",
+        "level": 0,
+        "side": "left",
+        "baseName": "Kość jarzmowa",
+        "baseLatin": "Os zygomaticum",
+        "name": "Kość jarzmowa lewa",
+        "latin": "Os zygomaticum sinistrum",
+        "id": "czaszka-left-zygomatic-bone",
+        "source": "left zygomatic bone",
+        "meshes": [
+          {
+            "name": "Left zygomatic bone",
+            "fma": "FMA52893",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "group": "Twarzoczaszka",
+        "location": "Boczna część twarzy pod oczodołem.",
+        "anatomy": "Kość z wyrostkami czołowym i skroniowym.",
+        "functionText": "Kształtuje policzek, oczodół i łuk jarzmowy.",
+        "level": 0,
+        "side": "right",
+        "baseName": "Kość jarzmowa",
+        "baseLatin": "Os zygomaticum",
+        "name": "Kość jarzmowa prawa",
+        "latin": "Os zygomaticum dextrum",
+        "id": "czaszka-right-zygomatic-bone",
+        "source": "right zygomatic bone",
+        "meshes": [
+          {
+            "name": "Right zygomatic bone",
+            "fma": "FMA52892",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "group": "Twarzoczaszka",
+        "location": "Przednia część przyśrodkowej ściany oczodołu.",
+        "anatomy": "Cienka blaszka z bruzdą łzową.",
+        "functionText": "Współtworzy dół woreczka łzowego.",
+        "level": 2,
+        "side": "left",
+        "baseName": "Kość łzowa",
+        "baseLatin": "Os lacrimale",
+        "name": "Kość łzowa lewa",
+        "latin": "Os lacrimale sinistrum",
+        "id": "czaszka-left-lacrimal-bone",
+        "source": "left lacrimal bone",
+        "meshes": [
+          {
+            "name": "Left lacrimal bone",
+            "fma": "FMA53646",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "group": "Twarzoczaszka",
+        "location": "Przednia część przyśrodkowej ściany oczodołu.",
+        "anatomy": "Cienka blaszka z bruzdą łzową.",
+        "functionText": "Współtworzy dół woreczka łzowego.",
+        "level": 2,
+        "side": "right",
+        "baseName": "Kość łzowa",
+        "baseLatin": "Os lacrimale",
+        "name": "Kość łzowa prawa",
+        "latin": "Os lacrimale dextrum",
+        "id": "czaszka-right-lacrimal-bone",
+        "source": "right lacrimal bone",
+        "meshes": [
+          {
+            "name": "Right lacrimal bone",
+            "fma": "FMA53645",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "group": "Twarzoczaszka",
+        "location": "Tylna część jamy nosowej i podniebienia twardego.",
+        "anatomy": "Blaszka pozioma i prostopadła.",
+        "functionText": "Oddziela jamę ustną od nosowej i współtworzy ściany nosa.",
+        "level": 2,
+        "side": "left",
+        "baseName": "Kość podniebienna",
+        "baseLatin": "Os palatinum",
+        "name": "Kość podniebienna lewa",
+        "latin": "Os palatinum sinistrum",
+        "id": "czaszka-left-palatine-bone",
+        "source": "left palatine bone",
+        "meshes": [
+          {
+            "name": "Left palatine bone",
+            "fma": "FMA53656",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "group": "Twarzoczaszka",
+        "location": "Tylna część jamy nosowej i podniebienia twardego.",
+        "anatomy": "Blaszka pozioma i prostopadła.",
+        "functionText": "Oddziela jamę ustną od nosowej i współtworzy ściany nosa.",
+        "level": 2,
+        "side": "right",
+        "baseName": "Kość podniebienna",
+        "baseLatin": "Os palatinum",
+        "name": "Kość podniebienna prawa",
+        "latin": "Os palatinum dextrum",
+        "id": "czaszka-right-palatine-bone",
+        "source": "right palatine bone",
+        "meshes": [
+          {
+            "name": "Right palatine bone",
+            "fma": "FMA53655",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "group": "Twarzoczaszka",
+        "location": "Środkowe piętro twarzy, poniżej oczodołu.",
+        "anatomy": "Trzon z zatoką szczękową i cztery wyrostki, w tym zębodołowy.",
+        "functionText": "Utrzymuje górne zęby i współtworzy oczodół i podniebienie.",
+        "level": 0,
+        "side": "left",
+        "baseName": "Szczęka",
+        "baseLatin": "Maxilla",
+        "name": "Szczęka lewa",
+        "latin": "Maxilla sinistra",
+        "id": "czaszka-left-maxilla",
+        "source": "left maxilla",
+        "meshes": [
+          {
+            "name": "Left maxilla",
+            "fma": "FMA53650",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "group": "Twarzoczaszka",
+        "location": "Środkowe piętro twarzy, poniżej oczodołu.",
+        "anatomy": "Trzon z zatoką szczękową i cztery wyrostki, w tym zębodołowy.",
+        "functionText": "Utrzymuje górne zęby i współtworzy oczodół i podniebienie.",
+        "level": 0,
+        "side": "right",
+        "baseName": "Szczęka",
+        "baseLatin": "Maxilla",
+        "name": "Szczęka prawa",
+        "latin": "Maxilla dextra",
+        "id": "czaszka-right-maxilla",
+        "source": "right maxilla",
+        "meshes": [
+          {
+            "name": "Right maxilla",
+            "fma": "FMA53649",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "group": "Twarzoczaszka",
+        "location": "Dolne piętro twarzy.",
+        "anatomy": "Trzon oraz dwie gałęzie z wyrostkami kłykciowym i dziobiastym.",
+        "functionText": "Porusza dolnym łukiem zębowym podczas żucia i mowy.",
+        "level": 0,
+        "name": "Żuchwa",
+        "latin": "Mandibula",
+        "id": "czaszka-mandible",
+        "source": "mandible",
+        "meshes": [
+          {
+            "name": "Mandible",
+            "fma": "FMA52748",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "group": "Twarzoczaszka",
+        "location": "Tylno-dolna część przegrody nosa.",
+        "anatomy": "Pojedyncza cienka blaszka kostna.",
+        "functionText": "Oddziela prawą i lewą jamę nosową.",
+        "level": 2,
+        "name": "Lemiesz",
+        "latin": "Vomer",
+        "id": "czaszka-vomer",
+        "source": "vomer",
+        "meshes": [
+          {
+            "name": "Vomer",
+            "fma": "FMA9710",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "group": "Twarzoczaszka",
+        "location": "Boczna ściana jamy nosowej.",
+        "anatomy": "Samodzielna, parzysta, zakrzywiona blaszka kostna.",
+        "functionText": "Zwiększa powierzchnię błony śluzowej i wpływa na przepływ powietrza.",
+        "level": 2,
+        "side": "left",
+        "baseName": "Małżowina nosowa dolna",
+        "baseLatin": "Concha nasalis inferior",
+        "name": "Małżowina nosowa dolna lewa",
+        "latin": "Concha nasalis inferior sinistra",
+        "id": "czaszka-left-inferior-nasal-concha",
+        "source": "left inferior nasal concha",
+        "meshes": [
+          {
+            "name": "Left inferior nasal concha",
+            "fma": "FMA54738",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "group": "Twarzoczaszka",
+        "location": "Boczna ściana jamy nosowej.",
+        "anatomy": "Samodzielna, parzysta, zakrzywiona blaszka kostna.",
+        "functionText": "Zwiększa powierzchnię błony śluzowej i wpływa na przepływ powietrza.",
+        "level": 2,
+        "side": "right",
+        "baseName": "Małżowina nosowa dolna",
+        "baseLatin": "Concha nasalis inferior",
+        "name": "Małżowina nosowa dolna prawa",
+        "latin": "Concha nasalis inferior dextra",
+        "id": "czaszka-right-inferior-nasal-concha",
+        "source": "right inferior nasal concha",
+        "meshes": [
+          {
+            "name": "Right inferior nasal concha",
+            "fma": "FMA54737",
+            "source": "BodyParts3D"
+          }
+        ]
+      }
+    ],
+    "missing": []
+  },
+  "kregoslup": {
+    "file": "models/kregoslup.glb",
+    "items": [
+      {
+        "name": "Kręg szczytowy C1",
+        "latin": "Atlas",
+        "group": "Szyjny",
+        "level": 0,
+        "location": "Odcinek szyjny kręgosłupa. Poziom C1.",
+        "anatomy": "Łuk przedni i tylny oraz dwie masy boczne. Nie ma typowego trzonu.",
+        "functionText": "Podtrzymuje czaszkę i uczestniczy w ruchach potakiwania.",
+        "id": "kregoslup-first-cervical-vertebra",
+        "source": "first cervical vertebra",
+        "meshes": [
+          {
+            "name": "Atlas",
+            "fma": "FMA12519",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kręg obrotowy C2",
+        "latin": "Axis",
+        "group": "Szyjny",
+        "level": 0,
+        "location": "Odcinek szyjny kręgosłupa. Poziom C2.",
+        "anatomy": "Charakterystyczny ząb wystaje ku górze i stanowi oś obrotu kręgu C1.",
+        "functionText": "Umożliwia obrót głowy w stawach szczytowo-obrotowych.",
+        "id": "kregoslup-second-cervical-vertebra",
+        "source": "second cervical vertebra",
+        "meshes": [
+          {
+            "name": "Axis",
+            "fma": "FMA12520",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kręg C3",
+        "latin": "Vertebra cervicalis 3",
+        "group": "Szyjny",
+        "level": 1,
+        "location": "Odcinek szyjny kręgosłupa. Poziom C3.",
+        "anatomy": "Trzon, łuk, wyrostki i otwory w wyrostkach poprzecznych.",
+        "functionText": "Przenosi obciążenia i współtworzy kanał kręgowy.",
+        "id": "kregoslup-third-cervical-vertebra",
+        "source": "third cervical vertebra",
+        "meshes": [
+          {
+            "name": "Third cervical vertebra",
+            "fma": "FMA12521",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kręg C4",
+        "latin": "Vertebra cervicalis 4",
+        "group": "Szyjny",
+        "level": 1,
+        "location": "Odcinek szyjny kręgosłupa. Poziom C4.",
+        "anatomy": "Trzon, łuk, wyrostki i otwory w wyrostkach poprzecznych.",
+        "functionText": "Przenosi obciążenia i współtworzy kanał kręgowy.",
+        "id": "kregoslup-fourth-cervical-vertebra",
+        "source": "fourth cervical vertebra",
+        "meshes": [
+          {
+            "name": "Fourth cervical vertebra",
+            "fma": "FMA12522",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kręg C5",
+        "latin": "Vertebra cervicalis 5",
+        "group": "Szyjny",
+        "level": 1,
+        "location": "Odcinek szyjny kręgosłupa. Poziom C5.",
+        "anatomy": "Trzon, łuk, wyrostki i otwory w wyrostkach poprzecznych.",
+        "functionText": "Przenosi obciążenia i współtworzy kanał kręgowy.",
+        "id": "kregoslup-fifth-cervical-vertebra",
+        "source": "fifth cervical vertebra",
+        "meshes": [
+          {
+            "name": "Fifth cervical vertebra",
+            "fma": "FMA12523",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kręg C6",
+        "latin": "Vertebra cervicalis 6",
+        "group": "Szyjny",
+        "level": 1,
+        "location": "Odcinek szyjny kręgosłupa. Poziom C6.",
+        "anatomy": "Trzon, łuk, wyrostki i otwory w wyrostkach poprzecznych.",
+        "functionText": "Przenosi obciążenia i współtworzy kanał kręgowy.",
+        "id": "kregoslup-sixth-cervical-vertebra",
+        "source": "sixth cervical vertebra",
+        "meshes": [
+          {
+            "name": "Sixth cervical vertebra",
+            "fma": "FMA12524",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kręg C7",
+        "latin": "Vertebra cervicalis 7",
+        "group": "Szyjny",
+        "level": 1,
+        "location": "Odcinek szyjny kręgosłupa. Poziom C7.",
+        "anatomy": "Trzon, łuk, wyrostki i otwory w wyrostkach poprzecznych.",
+        "functionText": "Przenosi obciążenia i współtworzy kanał kręgowy.",
+        "id": "kregoslup-seventh-cervical-vertebra",
+        "source": "seventh cervical vertebra",
+        "meshes": [
+          {
+            "name": "Seventh cervical vertebra",
+            "fma": "FMA12525",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kręg T1",
+        "latin": "Vertebra thoracica 1",
+        "group": "Piersiowy",
+        "level": 0,
+        "location": "Odcinek piersiowy kręgosłupa. Poziom T1.",
+        "anatomy": "Trzon, łuk, wyrostki oraz powierzchnie połączeń żebrowych.",
+        "functionText": "Współtworzy szkielet klatki piersiowej i chroni rdzeń kręgowy.",
+        "id": "kregoslup-first-thoracic-vertebra",
+        "source": "first thoracic vertebra",
+        "meshes": [
+          {
+            "name": "First thoracic vertebra",
+            "fma": "FMA9165",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kręg T2",
+        "latin": "Vertebra thoracica 2",
+        "group": "Piersiowy",
+        "level": 1,
+        "location": "Odcinek piersiowy kręgosłupa. Poziom T2.",
+        "anatomy": "Trzon, łuk, wyrostki oraz powierzchnie połączeń żebrowych.",
+        "functionText": "Współtworzy szkielet klatki piersiowej i chroni rdzeń kręgowy.",
+        "id": "kregoslup-second-thoracic-vertebra",
+        "source": "second thoracic vertebra",
+        "meshes": [
+          {
+            "name": "Second thoracic vertebra",
+            "fma": "FMA9187",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kręg T3",
+        "latin": "Vertebra thoracica 3",
+        "group": "Piersiowy",
+        "level": 1,
+        "location": "Odcinek piersiowy kręgosłupa. Poziom T3.",
+        "anatomy": "Trzon, łuk, wyrostki oraz powierzchnie połączeń żebrowych.",
+        "functionText": "Współtworzy szkielet klatki piersiowej i chroni rdzeń kręgowy.",
+        "id": "kregoslup-third-thoracic-vertebra",
+        "source": "third thoracic vertebra",
+        "meshes": [
+          {
+            "name": "Third thoracic vertebra",
+            "fma": "FMA9209",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kręg T4",
+        "latin": "Vertebra thoracica 4",
+        "group": "Piersiowy",
+        "level": 1,
+        "location": "Odcinek piersiowy kręgosłupa. Poziom T4.",
+        "anatomy": "Trzon, łuk, wyrostki oraz powierzchnie połączeń żebrowych.",
+        "functionText": "Współtworzy szkielet klatki piersiowej i chroni rdzeń kręgowy.",
+        "id": "kregoslup-fourth-thoracic-vertebra",
+        "source": "fourth thoracic vertebra",
+        "meshes": [
+          {
+            "name": "Fourth thoracic vertebra",
+            "fma": "FMA9248",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kręg T5",
+        "latin": "Vertebra thoracica 5",
+        "group": "Piersiowy",
+        "level": 1,
+        "location": "Odcinek piersiowy kręgosłupa. Poziom T5.",
+        "anatomy": "Trzon, łuk, wyrostki oraz powierzchnie połączeń żebrowych.",
+        "functionText": "Współtworzy szkielet klatki piersiowej i chroni rdzeń kręgowy.",
+        "id": "kregoslup-fifth-thoracic-vertebra",
+        "source": "fifth thoracic vertebra",
+        "meshes": [
+          {
+            "name": "Fifth thoracic vertebra",
+            "fma": "FMA9922",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kręg T6",
+        "latin": "Vertebra thoracica 6",
+        "group": "Piersiowy",
+        "level": 1,
+        "location": "Odcinek piersiowy kręgosłupa. Poziom T6.",
+        "anatomy": "Trzon, łuk, wyrostki oraz powierzchnie połączeń żebrowych.",
+        "functionText": "Współtworzy szkielet klatki piersiowej i chroni rdzeń kręgowy.",
+        "id": "kregoslup-sixth-thoracic-vertebra",
+        "source": "sixth thoracic vertebra",
+        "meshes": [
+          {
+            "name": "Sixth thoracic vertebra",
+            "fma": "FMA9945",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kręg T7",
+        "latin": "Vertebra thoracica 7",
+        "group": "Piersiowy",
+        "level": 1,
+        "location": "Odcinek piersiowy kręgosłupa. Poziom T7.",
+        "anatomy": "Trzon, łuk, wyrostki oraz powierzchnie połączeń żebrowych.",
+        "functionText": "Współtworzy szkielet klatki piersiowej i chroni rdzeń kręgowy.",
+        "id": "kregoslup-seventh-thoracic-vertebra",
+        "source": "seventh thoracic vertebra",
+        "meshes": [
+          {
+            "name": "Seventh thoracic vertebra",
+            "fma": "FMA9968",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kręg T8",
+        "latin": "Vertebra thoracica 8",
+        "group": "Piersiowy",
+        "level": 1,
+        "location": "Odcinek piersiowy kręgosłupa. Poziom T8.",
+        "anatomy": "Trzon, łuk, wyrostki oraz powierzchnie połączeń żebrowych.",
+        "functionText": "Współtworzy szkielet klatki piersiowej i chroni rdzeń kręgowy.",
+        "id": "kregoslup-eighth-thoracic-vertebra",
+        "source": "eighth thoracic vertebra",
+        "meshes": [
+          {
+            "name": "Eighth thoracic vertebra",
+            "fma": "FMA9991",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kręg T9",
+        "latin": "Vertebra thoracica 9",
+        "group": "Piersiowy",
+        "level": 1,
+        "location": "Odcinek piersiowy kręgosłupa. Poziom T9.",
+        "anatomy": "Trzon, łuk, wyrostki oraz powierzchnie połączeń żebrowych.",
+        "functionText": "Współtworzy szkielet klatki piersiowej i chroni rdzeń kręgowy.",
+        "id": "kregoslup-ninth-thoracic-vertebra",
+        "source": "ninth thoracic vertebra",
+        "meshes": [
+          {
+            "name": "Ninth thoracic vertebra",
+            "fma": "FMA10014",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kręg T10",
+        "latin": "Vertebra thoracica 10",
+        "group": "Piersiowy",
+        "level": 1,
+        "location": "Odcinek piersiowy kręgosłupa. Poziom T10.",
+        "anatomy": "Trzon, łuk, wyrostki oraz powierzchnie połączeń żebrowych.",
+        "functionText": "Współtworzy szkielet klatki piersiowej i chroni rdzeń kręgowy.",
+        "id": "kregoslup-tenth-thoracic-vertebra",
+        "source": "tenth thoracic vertebra",
+        "meshes": [
+          {
+            "name": "Tenth thoracic vertebra",
+            "fma": "FMA10037",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kręg T11",
+        "latin": "Vertebra thoracica 11",
+        "group": "Piersiowy",
+        "level": 1,
+        "location": "Odcinek piersiowy kręgosłupa. Poziom T11.",
+        "anatomy": "Trzon, łuk, wyrostki oraz powierzchnie połączeń żebrowych.",
+        "functionText": "Współtworzy szkielet klatki piersiowej i chroni rdzeń kręgowy.",
+        "id": "kregoslup-eleventh-thoracic-vertebra",
+        "source": "eleventh thoracic vertebra",
+        "meshes": [
+          {
+            "name": "Eleventh thoracic vertebra",
+            "fma": "FMA10059",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kręg T12",
+        "latin": "Vertebra thoracica 12",
+        "group": "Piersiowy",
+        "level": 1,
+        "location": "Odcinek piersiowy kręgosłupa. Poziom T12.",
+        "anatomy": "Trzon, łuk, wyrostki oraz powierzchnie połączeń żebrowych.",
+        "functionText": "Współtworzy szkielet klatki piersiowej i chroni rdzeń kręgowy.",
+        "id": "kregoslup-twelfth-thoracic-vertebra",
+        "source": "twelfth thoracic vertebra",
+        "meshes": [
+          {
+            "name": "Twelfth thoracic vertebra",
+            "fma": "FMA10081",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kręg L1",
+        "latin": "Vertebra lumbalis 1",
+        "group": "Lędźwiowy",
+        "level": 0,
+        "location": "Odcinek lędźwiowy kręgosłupa. Poziom L1.",
+        "anatomy": "Masywny trzon, łuk i wyrostki. Typowy wyrostek kolczysty jest szeroki i krótki.",
+        "functionText": "Przenosi obciążenia i współtworzy kanał kręgowy.",
+        "id": "kregoslup-first-lumbar-vertebra",
+        "source": "first lumbar vertebra",
+        "meshes": [
+          {
+            "name": "First lumbar vertebra",
+            "fma": "FMA13072",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kręg L2",
+        "latin": "Vertebra lumbalis 2",
+        "group": "Lędźwiowy",
+        "level": 1,
+        "location": "Odcinek lędźwiowy kręgosłupa. Poziom L2.",
+        "anatomy": "Masywny trzon, łuk i wyrostki. Typowy wyrostek kolczysty jest szeroki i krótki.",
+        "functionText": "Przenosi obciążenia i współtworzy kanał kręgowy.",
+        "id": "kregoslup-second-lumbar-vertebra",
+        "source": "second lumbar vertebra",
+        "meshes": [
+          {
+            "name": "Second lumbar vertebra",
+            "fma": "FMA13073",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kręg L3",
+        "latin": "Vertebra lumbalis 3",
+        "group": "Lędźwiowy",
+        "level": 1,
+        "location": "Odcinek lędźwiowy kręgosłupa. Poziom L3.",
+        "anatomy": "Masywny trzon, łuk i wyrostki. Typowy wyrostek kolczysty jest szeroki i krótki.",
+        "functionText": "Przenosi obciążenia i współtworzy kanał kręgowy.",
+        "id": "kregoslup-third-lumbar-vertebra",
+        "source": "third lumbar vertebra",
+        "meshes": [
+          {
+            "name": "Third lumbar vertebra",
+            "fma": "FMA13074",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kręg L4",
+        "latin": "Vertebra lumbalis 4",
+        "group": "Lędźwiowy",
+        "level": 1,
+        "location": "Odcinek lędźwiowy kręgosłupa. Poziom L4.",
+        "anatomy": "Masywny trzon, łuk i wyrostki. Typowy wyrostek kolczysty jest szeroki i krótki.",
+        "functionText": "Przenosi obciążenia i współtworzy kanał kręgowy.",
+        "id": "kregoslup-fourth-lumbar-vertebra",
+        "source": "fourth lumbar vertebra",
+        "meshes": [
+          {
+            "name": "Fourth lumbar vertebra",
+            "fma": "FMA13075",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kręg L5",
+        "latin": "Vertebra lumbalis 5",
+        "group": "Lędźwiowy",
+        "level": 1,
+        "location": "Odcinek lędźwiowy kręgosłupa. Poziom L5.",
+        "anatomy": "Masywny trzon, łuk i wyrostki. Typowy wyrostek kolczysty jest szeroki i krótki.",
+        "functionText": "Przenosi obciążenia i współtworzy kanał kręgowy.",
+        "id": "kregoslup-fifth-lumbar-vertebra",
+        "source": "fifth lumbar vertebra",
+        "meshes": [
+          {
+            "name": "Fifth lumbar vertebra",
+            "fma": "FMA13076",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kość krzyżowa",
+        "latin": "Os sacrum",
+        "group": "Krzyżowy",
+        "location": "Między kośćmi biodrowymi, poniżej L5.",
+        "anatomy": "Powstaje ze zrośnięcia pięciu kręgów krzyżowych.",
+        "functionText": "Przenosi ciężar tułowia na obręcz miedniczną.",
+        "id": "kregoslup-sacrum",
+        "source": "sacrum",
+        "meshes": [
+          {
+            "name": "Sacrum",
+            "fma": "FMA16202",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Krążek C2–C3",
+        "latin": "Discus intervertebralis C2–C3",
+        "group": "Szyjny",
+        "level": 2,
+        "location": "Między trzonami kręgów na poziomie C2–C3.",
+        "anatomy": "Obwodowy pierścień włóknisty otacza jądro miażdżyste.",
+        "functionText": "Rozkłada obciążenia i pozwala na niewielki ruch między sąsiednimi trzonami.",
+        "id": "kregoslup-intervertebral-disk-of-axis",
+        "source": "intervertebral disk of axis",
+        "meshes": [
+          {
+            "name": "Intervertebral disk of axis",
+            "fma": "FMA25058",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Krążek C3–C4",
+        "latin": "Discus intervertebralis C3–C4",
+        "group": "Szyjny",
+        "level": 2,
+        "location": "Między trzonami kręgów na poziomie C3–C4.",
+        "anatomy": "Obwodowy pierścień włóknisty otacza jądro miażdżyste.",
+        "functionText": "Rozkłada obciążenia i pozwala na niewielki ruch między sąsiednimi trzonami.",
+        "id": "kregoslup-intervertebral-disk-of-third-cervical-vertebra",
+        "source": "intervertebral disk of third cervical vertebra",
+        "meshes": [
+          {
+            "name": "Intervertebral disk of third cervical vertebra",
+            "fma": "FMA13896",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Krążek C4–C5",
+        "latin": "Discus intervertebralis C4–C5",
+        "group": "Szyjny",
+        "level": 2,
+        "location": "Między trzonami kręgów na poziomie C4–C5.",
+        "anatomy": "Obwodowy pierścień włóknisty otacza jądro miażdżyste.",
+        "functionText": "Rozkłada obciążenia i pozwala na niewielki ruch między sąsiednimi trzonami.",
+        "id": "kregoslup-intervertebral-disk-of-fourth-cervical-vertebra",
+        "source": "intervertebral disk of fourth cervical vertebra",
+        "meshes": [
+          {
+            "name": "Intervertebral disk of fourth cervical vertebra",
+            "fma": "FMA13897",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Krążek C5–C6",
+        "latin": "Discus intervertebralis C5–C6",
+        "group": "Szyjny",
+        "level": 2,
+        "location": "Między trzonami kręgów na poziomie C5–C6.",
+        "anatomy": "Obwodowy pierścień włóknisty otacza jądro miażdżyste.",
+        "functionText": "Rozkłada obciążenia i pozwala na niewielki ruch między sąsiednimi trzonami.",
+        "id": "kregoslup-intervertebral-disk-of-fifth-cervical-vertebra",
+        "source": "intervertebral disk of fifth cervical vertebra",
+        "meshes": [
+          {
+            "name": "Intervertebral disk of fifth cervical vertebra",
+            "fma": "FMA13898",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Krążek C6–C7",
+        "latin": "Discus intervertebralis C6–C7",
+        "group": "Szyjny",
+        "level": 2,
+        "location": "Między trzonami kręgów na poziomie C6–C7.",
+        "anatomy": "Obwodowy pierścień włóknisty otacza jądro miażdżyste.",
+        "functionText": "Rozkłada obciążenia i pozwala na niewielki ruch między sąsiednimi trzonami.",
+        "id": "kregoslup-intervertebral-disk-of-sixth-cervical-vertebra",
+        "source": "intervertebral disk of sixth cervical vertebra",
+        "meshes": [
+          {
+            "name": "Intervertebral disk of sixth cervical vertebra",
+            "fma": "FMA13899",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Krążek C7–T1",
+        "latin": "Discus intervertebralis C7–T1",
+        "group": "Szyjny",
+        "level": 2,
+        "location": "Między trzonami kręgów na poziomie C7–T1.",
+        "anatomy": "Obwodowy pierścień włóknisty otacza jądro miażdżyste.",
+        "functionText": "Rozkłada obciążenia i pozwala na niewielki ruch między sąsiednimi trzonami.",
+        "id": "kregoslup-intervertebral-disk-of-seventh-cervical-vertebra",
+        "source": "intervertebral disk of seventh cervical vertebra",
+        "meshes": [
+          {
+            "name": "Intervertebral disk of seventh cervical vertebra",
+            "fma": "FMA13900",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Krążek T1–T2",
+        "latin": "Discus intervertebralis T1–T2",
+        "group": "Piersiowy",
+        "level": 2,
+        "location": "Między trzonami kręgów na poziomie T1–T2.",
+        "anatomy": "Obwodowy pierścień włóknisty otacza jądro miażdżyste.",
+        "functionText": "Rozkłada obciążenia i pozwala na niewielki ruch między sąsiednimi trzonami.",
+        "id": "kregoslup-intervertebral-disk-of-first-thoracic-vertebra",
+        "source": "intervertebral disk of first thoracic vertebra",
+        "meshes": [
+          {
+            "name": "Intervertebral disk of first thoracic vertebra",
+            "fma": "FMA10458",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Krążek T2–T3",
+        "latin": "Discus intervertebralis T2–T3",
+        "group": "Piersiowy",
+        "level": 2,
+        "location": "Między trzonami kręgów na poziomie T2–T3.",
+        "anatomy": "Obwodowy pierścień włóknisty otacza jądro miażdżyste.",
+        "functionText": "Rozkłada obciążenia i pozwala na niewielki ruch między sąsiednimi trzonami.",
+        "id": "kregoslup-intervertebral-disk-of-second-thoracic-vertebra",
+        "source": "intervertebral disk of second thoracic vertebra",
+        "meshes": [
+          {
+            "name": "Intervertebral disk of second thoracic vertebra",
+            "fma": "FMA13495",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Krążek T3–T4",
+        "latin": "Discus intervertebralis T3–T4",
+        "group": "Piersiowy",
+        "level": 2,
+        "location": "Między trzonami kręgów na poziomie T3–T4.",
+        "anatomy": "Obwodowy pierścień włóknisty otacza jądro miażdżyste.",
+        "functionText": "Rozkłada obciążenia i pozwala na niewielki ruch między sąsiednimi trzonami.",
+        "id": "kregoslup-intervertebral-disk-of-third-thoracic-vertebra",
+        "source": "intervertebral disk of third thoracic vertebra",
+        "meshes": [
+          {
+            "name": "Intervertebral disk of third thoracic vertebra",
+            "fma": "FMA13500",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Krążek T4–T5",
+        "latin": "Discus intervertebralis T4–T5",
+        "group": "Piersiowy",
+        "level": 2,
+        "location": "Między trzonami kręgów na poziomie T4–T5.",
+        "anatomy": "Obwodowy pierścień włóknisty otacza jądro miażdżyste.",
+        "functionText": "Rozkłada obciążenia i pozwala na niewielki ruch między sąsiednimi trzonami.",
+        "id": "kregoslup-intervertebral-disk-of-fourth-thoracic-vertebra",
+        "source": "intervertebral disk of fourth thoracic vertebra",
+        "meshes": [
+          {
+            "name": "Intervertebral disk of fourth thoracic vertebra",
+            "fma": "FMA13501",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Krążek T5–T6",
+        "latin": "Discus intervertebralis T5–T6",
+        "group": "Piersiowy",
+        "level": 2,
+        "location": "Między trzonami kręgów na poziomie T5–T6.",
+        "anatomy": "Obwodowy pierścień włóknisty otacza jądro miażdżyste.",
+        "functionText": "Rozkłada obciążenia i pozwala na niewielki ruch między sąsiednimi trzonami.",
+        "id": "kregoslup-intervertebral-disk-of-fifth-thoracic-vertebra",
+        "source": "intervertebral disk of fifth thoracic vertebra",
+        "meshes": [
+          {
+            "name": "Intervertebral disk of fifth thoracic vertebra",
+            "fma": "FMA13502",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Krążek T6–T7",
+        "latin": "Discus intervertebralis T6–T7",
+        "group": "Piersiowy",
+        "level": 2,
+        "location": "Między trzonami kręgów na poziomie T6–T7.",
+        "anatomy": "Obwodowy pierścień włóknisty otacza jądro miażdżyste.",
+        "functionText": "Rozkłada obciążenia i pozwala na niewielki ruch między sąsiednimi trzonami.",
+        "id": "kregoslup-intervertebral-disk-of-sixth-thoracic-vertebra",
+        "source": "intervertebral disk of sixth thoracic vertebra",
+        "meshes": [
+          {
+            "name": "Intervertebral disk of sixth thoracic vertebra",
+            "fma": "FMA13503",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Krążek T7–T8",
+        "latin": "Discus intervertebralis T7–T8",
+        "group": "Piersiowy",
+        "level": 2,
+        "location": "Między trzonami kręgów na poziomie T7–T8.",
+        "anatomy": "Obwodowy pierścień włóknisty otacza jądro miażdżyste.",
+        "functionText": "Rozkłada obciążenia i pozwala na niewielki ruch między sąsiednimi trzonami.",
+        "id": "kregoslup-intervertebral-disk-of-seventh-thoracic-vertebra",
+        "source": "intervertebral disk of seventh thoracic vertebra",
+        "meshes": [
+          {
+            "name": "Intervertebral disk of seventh thoracic vertebra",
+            "fma": "FMA13504",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Krążek T8–T9",
+        "latin": "Discus intervertebralis T8–T9",
+        "group": "Piersiowy",
+        "level": 2,
+        "location": "Między trzonami kręgów na poziomie T8–T9.",
+        "anatomy": "Obwodowy pierścień włóknisty otacza jądro miażdżyste.",
+        "functionText": "Rozkłada obciążenia i pozwala na niewielki ruch między sąsiednimi trzonami.",
+        "id": "kregoslup-intervertebral-disk-of-eighth-thoracic-vertebra",
+        "source": "intervertebral disk of eighth thoracic vertebra",
+        "meshes": [
+          {
+            "name": "Intervertebral disk of eighth thoracic vertebra",
+            "fma": "FMA13505",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Krążek T9–T10",
+        "latin": "Discus intervertebralis T9–T10",
+        "group": "Piersiowy",
+        "level": 2,
+        "location": "Między trzonami kręgów na poziomie T9–T10.",
+        "anatomy": "Obwodowy pierścień włóknisty otacza jądro miażdżyste.",
+        "functionText": "Rozkłada obciążenia i pozwala na niewielki ruch między sąsiednimi trzonami.",
+        "id": "kregoslup-intervertebral-disk-of-ninth-thoracic-vertebra",
+        "source": "intervertebral disk of ninth thoracic vertebra",
+        "meshes": [
+          {
+            "name": "Intervertebral disk of ninth thoracic vertebra",
+            "fma": "FMA13506",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Krążek T10–T11",
+        "latin": "Discus intervertebralis T10–T11",
+        "group": "Piersiowy",
+        "level": 2,
+        "location": "Między trzonami kręgów na poziomie T10–T11.",
+        "anatomy": "Obwodowy pierścień włóknisty otacza jądro miażdżyste.",
+        "functionText": "Rozkłada obciążenia i pozwala na niewielki ruch między sąsiednimi trzonami.",
+        "id": "kregoslup-intervertebral-disk-of-tenth-thoracic-vertebra",
+        "source": "intervertebral disk of tenth thoracic vertebra",
+        "meshes": [
+          {
+            "name": "Intervertebral disk of tenth thoracic vertebra",
+            "fma": "FMA13507",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Krążek T11–T12",
+        "latin": "Discus intervertebralis T11–T12",
+        "group": "Piersiowy",
+        "level": 2,
+        "location": "Między trzonami kręgów na poziomie T11–T12.",
+        "anatomy": "Obwodowy pierścień włóknisty otacza jądro miażdżyste.",
+        "functionText": "Rozkłada obciążenia i pozwala na niewielki ruch między sąsiednimi trzonami.",
+        "id": "kregoslup-intervertebral-disk-of-eleventh-thoracic-vertebra",
+        "source": "intervertebral disk of eleventh thoracic vertebra",
+        "meshes": [
+          {
+            "name": "Intervertebral disk of eleventh thoracic vertebra",
+            "fma": "FMA13508",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Krążek L1–L2",
+        "latin": "Discus intervertebralis L1–L2",
+        "group": "Lędźwiowy",
+        "level": 2,
+        "location": "Między trzonami kręgów na poziomie L1–L2.",
+        "anatomy": "Obwodowy pierścień włóknisty otacza jądro miażdżyste.",
+        "functionText": "Rozkłada obciążenia i pozwala na niewielki ruch między sąsiednimi trzonami.",
+        "id": "kregoslup-intervertebral-disk-of-first-lumbar-vertebra",
+        "source": "intervertebral disk of first lumbar vertebra",
+        "meshes": [
+          {
+            "name": "Intervertebral disk of first lumbar vertebra",
+            "fma": "FMA16033",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Krążek L2–L3",
+        "latin": "Discus intervertebralis L2–L3",
+        "group": "Lędźwiowy",
+        "level": 2,
+        "location": "Między trzonami kręgów na poziomie L2–L3.",
+        "anatomy": "Obwodowy pierścień włóknisty otacza jądro miażdżyste.",
+        "functionText": "Rozkłada obciążenia i pozwala na niewielki ruch między sąsiednimi trzonami.",
+        "id": "kregoslup-intervertebral-disk-of-second-lumbar-vertebra",
+        "source": "intervertebral disk of second lumbar vertebra",
+        "meshes": [
+          {
+            "name": "Intervertebral disk of second lumbar vertebra",
+            "fma": "FMA16034",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Krążek L3–L4",
+        "latin": "Discus intervertebralis L3–L4",
+        "group": "Lędźwiowy",
+        "level": 2,
+        "location": "Między trzonami kręgów na poziomie L3–L4.",
+        "anatomy": "Obwodowy pierścień włóknisty otacza jądro miażdżyste.",
+        "functionText": "Rozkłada obciążenia i pozwala na niewielki ruch między sąsiednimi trzonami.",
+        "id": "kregoslup-intervertebral-disk-of-third-lumbar-vertebra",
+        "source": "intervertebral disk of third lumbar vertebra",
+        "meshes": [
+          {
+            "name": "Intervertebral disk of third lumbar vertebra",
+            "fma": "FMA16035",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Krążek L4–L5",
+        "latin": "Discus intervertebralis L4–L5",
+        "group": "Lędźwiowy",
+        "level": 2,
+        "location": "Między trzonami kręgów na poziomie L4–L5.",
+        "anatomy": "Obwodowy pierścień włóknisty otacza jądro miażdżyste.",
+        "functionText": "Rozkłada obciążenia i pozwala na niewielki ruch między sąsiednimi trzonami.",
+        "id": "kregoslup-intervertebral-disk-of-fourth-lumbar-vertebra",
+        "source": "intervertebral disk of fourth lumbar vertebra",
+        "meshes": [
+          {
+            "name": "Intervertebral disk of fourth lumbar vertebra",
+            "fma": "FMA16036",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Krążek L5–S1",
+        "latin": "Discus intervertebralis L5–S1",
+        "group": "Lędźwiowy",
+        "level": 2,
+        "location": "Między trzonami kręgów na poziomie L5–S1.",
+        "anatomy": "Obwodowy pierścień włóknisty otacza jądro miażdżyste.",
+        "functionText": "Rozkłada obciążenia i pozwala na niewielki ruch między sąsiednimi trzonami.",
+        "id": "kregoslup-intervertebral-disk-of-fifth-lumbar-vertebra",
+        "source": "intervertebral disk of fifth lumbar vertebra",
+        "meshes": [
+          {
+            "name": "Intervertebral disk of fifth lumbar vertebra",
+            "fma": "FMA16037",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "name": "Kość guziczna",
+        "latin": "Os coccygis",
+        "group": "Guziczny",
+        "location": "Dolny koniec kręgosłupa.",
+        "anatomy": "Zwykle trzy do pięciu szczątkowych kręgów guzicznych.",
+        "functionText": "Jest miejscem przyczepu struktur dna miednicy.",
+        "id": "kregoslup-coccyx",
+        "source": "coccyx",
+        "meshes": [
+          {
+            "name": "Coccyx",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "name": "Krążek T12–L1",
+        "latin": "Discus intervertebralis T12–L1",
+        "group": "Piersiowy",
+        "level": 2,
+        "location": "Między trzonami kręgów na poziomie T12–L1.",
+        "anatomy": "Obwodowy pierścień włóknisty otacza jądro miażdżyste.",
+        "functionText": "Rozkłada obciążenia i pozwala na niewielki ruch między sąsiednimi trzonami.",
+        "id": "kregoslup-intervertebral-disk-of-twelfth-thoracic-vertebra",
+        "source": "intervertebral disk of twelfth thoracic vertebra",
+        "meshes": [
+          {
+            "name": "Intervertebral disc T12-L1",
+            "source": "Z-Anatomy"
+          }
+        ]
+      }
+    ],
+    "missing": []
+  },
+  "cialo": {
+    "file": "models/cialo.glb",
+    "items": [
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień mostkowo-obojczykowo-sutkowy",
+        "baseLatin": "Musculus sternocleidomastoideus",
+        "name": "Mięsień mostkowo-obojczykowo-sutkowy lewy",
+        "latin": "Musculus sternocleidomastoideus sinister",
+        "group": "Szyja",
+        "deep": false,
+        "level": 0,
+        "location": "Boczna i przednia część szyi.",
+        "anatomy": "Dwie głowy łączą się we wspólny brzusiec.",
+        "functionText": "Jednostronnie obraca głowę w stronę przeciwną i pochyla ją w swoją stronę.",
+        "origin": "Rękojeść mostka i przyśrodkowa część obojczyka.",
+        "insertion": "Wyrostek sutkowaty i boczna część kresy karkowej górnej.",
+        "id": "cialo-left-sternocleidomastoid",
+        "source": "left sternocleidomastoid",
+        "meshes": [
+          {
+            "name": "Left sternocleidomastoid",
+            "fma": "FMA13409",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień mostkowo-obojczykowo-sutkowy",
+        "baseLatin": "Musculus sternocleidomastoideus",
+        "name": "Mięsień mostkowo-obojczykowo-sutkowy prawy",
+        "latin": "Musculus sternocleidomastoideus dexter",
+        "group": "Szyja",
+        "deep": false,
+        "level": 0,
+        "location": "Boczna i przednia część szyi.",
+        "anatomy": "Dwie głowy łączą się we wspólny brzusiec.",
+        "functionText": "Jednostronnie obraca głowę w stronę przeciwną i pochyla ją w swoją stronę.",
+        "origin": "Rękojeść mostka i przyśrodkowa część obojczyka.",
+        "insertion": "Wyrostek sutkowaty i boczna część kresy karkowej górnej.",
+        "id": "cialo-right-sternocleidomastoid",
+        "source": "right sternocleidomastoid",
+        "meshes": [
+          {
+            "name": "Right sternocleidomastoid",
+            "fma": "FMA13408",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień pochyły przedni",
+        "baseLatin": "Musculus scalenus anterior",
+        "name": "Mięsień pochyły przedni lewy",
+        "latin": "Musculus scalenus anterior sinister",
+        "group": "Szyja",
+        "deep": true,
+        "level": 2,
+        "location": "Głęboka boczna część szyi.",
+        "anatomy": "Biegnie skośnie ku pierwszemu żebru.",
+        "functionText": "Pochyla szyję i unosi pierwsze żebro.",
+        "origin": "Guzki przednie wyrostków poprzecznych C3–C6.",
+        "insertion": "Guzek mięśnia pochyłego przedniego na pierwszym żebrze.",
+        "id": "cialo-left-anterior-scalene",
+        "source": "left anterior scalene",
+        "meshes": [
+          {
+            "name": "Left scalenus anterior",
+            "fma": "FMA13393",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień pochyły przedni",
+        "baseLatin": "Musculus scalenus anterior",
+        "name": "Mięsień pochyły przedni prawy",
+        "latin": "Musculus scalenus anterior dexter",
+        "group": "Szyja",
+        "deep": true,
+        "level": 2,
+        "location": "Głęboka boczna część szyi.",
+        "anatomy": "Biegnie skośnie ku pierwszemu żebru.",
+        "functionText": "Pochyla szyję i unosi pierwsze żebro.",
+        "origin": "Guzki przednie wyrostków poprzecznych C3–C6.",
+        "insertion": "Guzek mięśnia pochyłego przedniego na pierwszym żebrze.",
+        "id": "cialo-right-anterior-scalene",
+        "source": "right anterior scalene",
+        "meshes": [
+          {
+            "name": "Right scalenus anterior",
+            "fma": "FMA13392",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień piersiowy większy",
+        "baseLatin": "Musculus pectoralis major",
+        "name": "Mięsień piersiowy większy lewy",
+        "latin": "Musculus pectoralis major sinister",
+        "group": "Klatka piersiowa",
+        "deep": false,
+        "level": 0,
+        "location": "Przednia ściana klatki piersiowej.",
+        "anatomy": "Szeroki mięsień o częściach obojczykowej, mostkowo-żebrowej i brzusznej.",
+        "functionText": "Przywodzi i obraca ramię do wewnątrz.",
+        "origin": "Przyśrodkowy obojczyk, mostek, górne chrząstki żebrowe i rozcięgno brzucha.",
+        "insertion": "Grzebień guzka większego kości ramiennej.",
+        "id": "cialo-left-pectoralis-major",
+        "source": "left pectoralis major",
+        "meshes": [
+          {
+            "name": "Abdominal part of left pectoralis major",
+            "fma": "FMA45875",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Clavicular part of left pectoralis major",
+            "fma": "FMA34691",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Sternocostal part of left pectoralis major",
+            "fma": "FMA79980",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień piersiowy większy",
+        "baseLatin": "Musculus pectoralis major",
+        "name": "Mięsień piersiowy większy prawy",
+        "latin": "Musculus pectoralis major dexter",
+        "group": "Klatka piersiowa",
+        "deep": false,
+        "level": 0,
+        "location": "Przednia ściana klatki piersiowej.",
+        "anatomy": "Szeroki mięsień o częściach obojczykowej, mostkowo-żebrowej i brzusznej.",
+        "functionText": "Przywodzi i obraca ramię do wewnątrz.",
+        "origin": "Przyśrodkowy obojczyk, mostek, górne chrząstki żebrowe i rozcięgno brzucha.",
+        "insertion": "Grzebień guzka większego kości ramiennej.",
+        "id": "cialo-right-pectoralis-major",
+        "source": "right pectoralis major",
+        "meshes": [
+          {
+            "name": "Abdominal part of right pectoralis major",
+            "fma": "FMA45874",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Clavicular part of right pectoralis major",
+            "fma": "FMA34690",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Sternocostal part of right pectoralis major",
+            "fma": "FMA79979",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień piersiowy mniejszy",
+        "baseLatin": "Musculus pectoralis minor",
+        "name": "Mięsień piersiowy mniejszy lewy",
+        "latin": "Musculus pectoralis minor sinister",
+        "group": "Klatka piersiowa",
+        "deep": true,
+        "level": 2,
+        "location": "Pod mięśniem piersiowym większym.",
+        "anatomy": "Trójkątny mięsień od żeber do łopatki.",
+        "functionText": "Pociąga łopatkę do przodu i ku dołowi.",
+        "origin": "Żebra III–V w okolicy chrząstek.",
+        "insertion": "Wyrostek kruczy łopatki.",
+        "id": "cialo-left-pectoralis-minor",
+        "source": "left pectoralis minor",
+        "meshes": [
+          {
+            "name": "Left pectoralis minor",
+            "fma": "FMA13376",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień piersiowy mniejszy",
+        "baseLatin": "Musculus pectoralis minor",
+        "name": "Mięsień piersiowy mniejszy prawy",
+        "latin": "Musculus pectoralis minor dexter",
+        "group": "Klatka piersiowa",
+        "deep": true,
+        "level": 2,
+        "location": "Pod mięśniem piersiowym większym.",
+        "anatomy": "Trójkątny mięsień od żeber do łopatki.",
+        "functionText": "Pociąga łopatkę do przodu i ku dołowi.",
+        "origin": "Żebra III–V w okolicy chrząstek.",
+        "insertion": "Wyrostek kruczy łopatki.",
+        "id": "cialo-right-pectoralis-minor",
+        "source": "right pectoralis minor",
+        "meshes": [
+          {
+            "name": "Right pectoralis minor",
+            "fma": "FMA13375",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień zębaty przedni",
+        "baseLatin": "Musculus serratus anterior",
+        "name": "Mięsień zębaty przedni lewy",
+        "latin": "Musculus serratus anterior sinister",
+        "group": "Klatka piersiowa",
+        "deep": false,
+        "level": 0,
+        "location": "Boczna ściana klatki piersiowej.",
+        "anatomy": "Szereg zębów mięśniowych schodzących z żeber.",
+        "functionText": "Wysuwa łopatkę i obraca ją ku górze.",
+        "origin": "Boczne powierzchnie górnych ośmiu lub dziewięciu żeber.",
+        "insertion": "Brzeg przyśrodkowy łopatki od strony żebrowej.",
+        "id": "cialo-left-serratus-anterior",
+        "source": "left serratus anterior",
+        "meshes": [
+          {
+            "name": "Left serratus anterior",
+            "fma": "FMA13399",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień zębaty przedni",
+        "baseLatin": "Musculus serratus anterior",
+        "name": "Mięsień zębaty przedni prawy",
+        "latin": "Musculus serratus anterior dexter",
+        "group": "Klatka piersiowa",
+        "deep": false,
+        "level": 0,
+        "location": "Boczna ściana klatki piersiowej.",
+        "anatomy": "Szereg zębów mięśniowych schodzących z żeber.",
+        "functionText": "Wysuwa łopatkę i obraca ją ku górze.",
+        "origin": "Boczne powierzchnie górnych ośmiu lub dziewięciu żeber.",
+        "insertion": "Brzeg przyśrodkowy łopatki od strony żebrowej.",
+        "id": "cialo-right-serratus-anterior",
+        "source": "right serratus anterior",
+        "meshes": [
+          {
+            "name": "Right serratus anterior",
+            "fma": "FMA13398",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień prosty brzucha",
+        "baseLatin": "Musculus rectus abdominis",
+        "name": "Mięsień prosty brzucha lewy",
+        "latin": "Musculus rectus abdominis sinister",
+        "group": "Brzuch",
+        "deep": false,
+        "level": 0,
+        "location": "Przednia ściana brzucha przy kresie białej.",
+        "anatomy": "Pionowy pas mięśniowy z poprzecznymi smugami ścięgnistymi.",
+        "functionText": "Zgina tułów i wspomaga tłocznię brzuszną.",
+        "origin": "Grzebień i spojenie łonowe.",
+        "insertion": "Wyrostek mieczykowaty i chrząstki żeber V–VII.",
+        "id": "cialo-left-rectus-abdominis",
+        "source": "left rectus abdominis",
+        "meshes": [
+          {
+            "name": "Left rectus abdominis",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień prosty brzucha",
+        "baseLatin": "Musculus rectus abdominis",
+        "name": "Mięsień prosty brzucha prawy",
+        "latin": "Musculus rectus abdominis dexter",
+        "group": "Brzuch",
+        "deep": false,
+        "level": 0,
+        "location": "Przednia ściana brzucha przy kresie białej.",
+        "anatomy": "Pionowy pas mięśniowy z poprzecznymi smugami ścięgnistymi.",
+        "functionText": "Zgina tułów i wspomaga tłocznię brzuszną.",
+        "origin": "Grzebień i spojenie łonowe.",
+        "insertion": "Wyrostek mieczykowaty i chrząstki żeber V–VII.",
+        "id": "cialo-right-rectus-abdominis",
+        "source": "right rectus abdominis",
+        "meshes": [
+          {
+            "name": "Right rectus abdominis",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień skośny zewnętrzny brzucha",
+        "baseLatin": "Musculus obliquus externus abdominis",
+        "name": "Mięsień skośny zewnętrzny brzucha lewy",
+        "latin": "Musculus obliquus externus abdominis sinister",
+        "group": "Brzuch",
+        "deep": false,
+        "level": 0,
+        "location": "Warstwa powierzchowna bocznej ściany brzucha.",
+        "anatomy": "Włókna przebiegają w dół i do przodu.",
+        "functionText": "Obraca tułów w stronę przeciwną oraz zgina go.",
+        "origin": "Powierzchnie zewnętrzne żeber V–XII.",
+        "insertion": "Grzebień biodrowy, kresa biała i guzek łonowy.",
+        "id": "cialo-left-external-oblique",
+        "source": "left external oblique",
+        "meshes": [
+          {
+            "name": "Left external oblique",
+            "fma": "FMA13337",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień skośny zewnętrzny brzucha",
+        "baseLatin": "Musculus obliquus externus abdominis",
+        "name": "Mięsień skośny zewnętrzny brzucha prawy",
+        "latin": "Musculus obliquus externus abdominis dexter",
+        "group": "Brzuch",
+        "deep": false,
+        "level": 0,
+        "location": "Warstwa powierzchowna bocznej ściany brzucha.",
+        "anatomy": "Włókna przebiegają w dół i do przodu.",
+        "functionText": "Obraca tułów w stronę przeciwną oraz zgina go.",
+        "origin": "Powierzchnie zewnętrzne żeber V–XII.",
+        "insertion": "Grzebień biodrowy, kresa biała i guzek łonowy.",
+        "id": "cialo-right-external-oblique",
+        "source": "right external oblique",
+        "meshes": [
+          {
+            "name": "Right external oblique",
+            "fma": "FMA13336",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień poprzeczny brzucha",
+        "baseLatin": "Musculus transversus abdominis",
+        "name": "Mięsień poprzeczny brzucha lewy",
+        "latin": "Musculus transversus abdominis sinister",
+        "group": "Brzuch",
+        "deep": true,
+        "level": 2,
+        "location": "Najgłębsza warstwa bocznej ściany brzucha.",
+        "anatomy": "Włókna przebiegają głównie poprzecznie.",
+        "functionText": "Zwiększa ciśnienie w jamie brzusznej i stabilizuje tułów.",
+        "origin": "Dolne chrząstki żebrowe, powięź piersiowo-lędźwiowa, grzebień biodrowy i więzadło pachwinowe.",
+        "insertion": "Kresa biała oraz okolica grzebienia łonowego.",
+        "id": "cialo-left-transversus-abdominis",
+        "source": "left transversus abdominis",
+        "meshes": [
+          {
+            "name": "Left transversus abdominis",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień poprzeczny brzucha",
+        "baseLatin": "Musculus transversus abdominis",
+        "name": "Mięsień poprzeczny brzucha prawy",
+        "latin": "Musculus transversus abdominis dexter",
+        "group": "Brzuch",
+        "deep": true,
+        "level": 2,
+        "location": "Najgłębsza warstwa bocznej ściany brzucha.",
+        "anatomy": "Włókna przebiegają głównie poprzecznie.",
+        "functionText": "Zwiększa ciśnienie w jamie brzusznej i stabilizuje tułów.",
+        "origin": "Dolne chrząstki żebrowe, powięź piersiowo-lędźwiowa, grzebień biodrowy i więzadło pachwinowe.",
+        "insertion": "Kresa biała oraz okolica grzebienia łonowego.",
+        "id": "cialo-right-transversus-abdominis",
+        "source": "right transversus abdominis",
+        "meshes": [
+          {
+            "name": "Right transversus abdominis",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień czworoboczny",
+        "baseLatin": "Musculus trapezius",
+        "name": "Mięsień czworoboczny lewy",
+        "latin": "Musculus trapezius sinister",
+        "group": "Plecy",
+        "deep": false,
+        "level": 0,
+        "location": "Grzbiet i kark, powierzchownie.",
+        "anatomy": "Część zstępująca, poprzeczna i wstępująca.",
+        "functionText": "Unosi, cofa i obniża łopatkę. Współuczestniczy w jej rotacji.",
+        "origin": "Potylica, więzadło karkowe i wyrostki kolczyste C7–T12.",
+        "insertion": "Boczny obojczyk, wyrostek barkowy i grzebień łopatki.",
+        "id": "cialo-left-trapezius",
+        "source": "left trapezius",
+        "meshes": [
+          {
+            "name": "Ascending part of left trapezius",
+            "fma": "FMA33583",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Descending part of left trapezius",
+            "fma": "FMA33587",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Transverse part of left trapezius",
+            "fma": "FMA33585",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień czworoboczny",
+        "baseLatin": "Musculus trapezius",
+        "name": "Mięsień czworoboczny prawy",
+        "latin": "Musculus trapezius dexter",
+        "group": "Plecy",
+        "deep": false,
+        "level": 0,
+        "location": "Grzbiet i kark, powierzchownie.",
+        "anatomy": "Część zstępująca, poprzeczna i wstępująca.",
+        "functionText": "Unosi, cofa i obniża łopatkę. Współuczestniczy w jej rotacji.",
+        "origin": "Potylica, więzadło karkowe i wyrostki kolczyste C7–T12.",
+        "insertion": "Boczny obojczyk, wyrostek barkowy i grzebień łopatki.",
+        "id": "cialo-right-trapezius",
+        "source": "right trapezius",
+        "meshes": [
+          {
+            "name": "Ascending part of right trapezius",
+            "fma": "FMA33581",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Descending part of right trapezius",
+            "fma": "FMA33586",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Transverse part of right trapezius",
+            "fma": "FMA33584",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień najszerszy grzbietu",
+        "baseLatin": "Musculus latissimus dorsi",
+        "name": "Mięsień najszerszy grzbietu lewy",
+        "latin": "Musculus latissimus dorsi sinister",
+        "group": "Plecy",
+        "deep": false,
+        "level": 0,
+        "location": "Powierzchowna dolna część pleców.",
+        "anatomy": "Rozległa płaska blaszka zbiegająca się ku ramieniu.",
+        "functionText": "Prostuje, przywodzi i obraca ramię do wewnątrz.",
+        "origin": "Dolne kręgi piersiowe, powięź piersiowo-lędźwiowa, grzebień biodrowy i dolne żebra.",
+        "insertion": "Dno bruzdy międzyguzkowej kości ramiennej.",
+        "id": "cialo-left-latissimus-dorsi",
+        "source": "left latissimus dorsi",
+        "meshes": [
+          {
+            "name": "Left latissimus dorsi",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień najszerszy grzbietu",
+        "baseLatin": "Musculus latissimus dorsi",
+        "name": "Mięsień najszerszy grzbietu prawy",
+        "latin": "Musculus latissimus dorsi dexter",
+        "group": "Plecy",
+        "deep": false,
+        "level": 0,
+        "location": "Powierzchowna dolna część pleców.",
+        "anatomy": "Rozległa płaska blaszka zbiegająca się ku ramieniu.",
+        "functionText": "Prostuje, przywodzi i obraca ramię do wewnątrz.",
+        "origin": "Dolne kręgi piersiowe, powięź piersiowo-lędźwiowa, grzebień biodrowy i dolne żebra.",
+        "insertion": "Dno bruzdy międzyguzkowej kości ramiennej.",
+        "id": "cialo-right-latissimus-dorsi",
+        "source": "right latissimus dorsi",
+        "meshes": [
+          {
+            "name": "Right latissimus dorsi",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień równoległoboczny większy",
+        "baseLatin": "Musculus rhomboideus major",
+        "name": "Mięsień równoległoboczny większy lewy",
+        "latin": "Musculus rhomboideus major sinister",
+        "group": "Plecy",
+        "deep": true,
+        "level": 2,
+        "location": "Pod mięśniem czworobocznym między łopatką a kręgosłupem.",
+        "anatomy": "Płaskie włókna skośne.",
+        "functionText": "Cofa łopatkę i obraca jej dolny kąt przyśrodkowo.",
+        "origin": "Wyrostki kolczyste T2–T5.",
+        "insertion": "Brzeg przyśrodkowy łopatki poniżej jej grzebienia.",
+        "id": "cialo-left-rhomboid-major",
+        "source": "left rhomboid major",
+        "meshes": [
+          {
+            "name": "Left rhomboid major",
+            "fma": "FMA13382",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień równoległoboczny większy",
+        "baseLatin": "Musculus rhomboideus major",
+        "name": "Mięsień równoległoboczny większy prawy",
+        "latin": "Musculus rhomboideus major dexter",
+        "group": "Plecy",
+        "deep": true,
+        "level": 2,
+        "location": "Pod mięśniem czworobocznym między łopatką a kręgosłupem.",
+        "anatomy": "Płaskie włókna skośne.",
+        "functionText": "Cofa łopatkę i obraca jej dolny kąt przyśrodkowo.",
+        "origin": "Wyrostki kolczyste T2–T5.",
+        "insertion": "Brzeg przyśrodkowy łopatki poniżej jej grzebienia.",
+        "id": "cialo-right-rhomboid-major",
+        "source": "right rhomboid major",
+        "meshes": [
+          {
+            "name": "Right rhomboid major",
+            "fma": "FMA13381",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień naramienny",
+        "baseLatin": "Musculus deltoideus",
+        "name": "Mięsień naramienny lewy",
+        "latin": "Musculus deltoideus sinister",
+        "group": "Obręcz barkowa",
+        "deep": false,
+        "level": 0,
+        "location": "Powierzchownie wokół stawu ramiennego.",
+        "anatomy": "Części obojczykowa, barkowa i grzebieniowa.",
+        "functionText": "Część barkowa odwodzi ramię, pozostałe części m.in. zginają lub prostują ramię.",
+        "origin": "Boczny obojczyk, wyrostek barkowy i grzebień łopatki.",
+        "insertion": "Guzowatość naramienna kości ramiennej.",
+        "id": "cialo-left-deltoid",
+        "source": "left deltoid",
+        "meshes": [
+          {
+            "name": "Acromial part of left deltoid",
+            "fma": "FMA34683",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Clavicular part of left deltoid",
+            "fma": "FMA34681",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Spinal part of left deltoid",
+            "fma": "FMA34685",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień naramienny",
+        "baseLatin": "Musculus deltoideus",
+        "name": "Mięsień naramienny prawy",
+        "latin": "Musculus deltoideus dexter",
+        "group": "Obręcz barkowa",
+        "deep": false,
+        "level": 0,
+        "location": "Powierzchownie wokół stawu ramiennego.",
+        "anatomy": "Części obojczykowa, barkowa i grzebieniowa.",
+        "functionText": "Część barkowa odwodzi ramię, pozostałe części m.in. zginają lub prostują ramię.",
+        "origin": "Boczny obojczyk, wyrostek barkowy i grzebień łopatki.",
+        "insertion": "Guzowatość naramienna kości ramiennej.",
+        "id": "cialo-right-deltoid",
+        "source": "right deltoid",
+        "meshes": [
+          {
+            "name": "Acromial part of right deltoid",
+            "fma": "FMA34682",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Clavicular part of right deltoid",
+            "fma": "FMA34680",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Spinal part of right deltoid",
+            "fma": "FMA34684",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień nadgrzebieniowy",
+        "baseLatin": "Musculus supraspinatus",
+        "name": "Mięsień nadgrzebieniowy lewy",
+        "latin": "Musculus supraspinatus sinister",
+        "group": "Obręcz barkowa",
+        "deep": true,
+        "level": 2,
+        "location": "W dole nadgrzebieniowym łopatki, pod mięśniem czworobocznym.",
+        "anatomy": "Ścięgno przebiega pod wyrostkiem barkowym.",
+        "functionText": "Wspomaga odwodzenie ramienia i stabilizuje głowę kości ramiennej.",
+        "origin": "Dół nadgrzebieniowy łopatki.",
+        "insertion": "Górna powierzchnia guzka większego kości ramiennej.",
+        "id": "cialo-left-supraspinatus",
+        "source": "left supraspinatus",
+        "meshes": [
+          {
+            "name": "Left supraspinatus",
+            "fma": "FMA32545",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień nadgrzebieniowy",
+        "baseLatin": "Musculus supraspinatus",
+        "name": "Mięsień nadgrzebieniowy prawy",
+        "latin": "Musculus supraspinatus dexter",
+        "group": "Obręcz barkowa",
+        "deep": true,
+        "level": 2,
+        "location": "W dole nadgrzebieniowym łopatki, pod mięśniem czworobocznym.",
+        "anatomy": "Ścięgno przebiega pod wyrostkiem barkowym.",
+        "functionText": "Wspomaga odwodzenie ramienia i stabilizuje głowę kości ramiennej.",
+        "origin": "Dół nadgrzebieniowy łopatki.",
+        "insertion": "Górna powierzchnia guzka większego kości ramiennej.",
+        "id": "cialo-right-supraspinatus",
+        "source": "right supraspinatus",
+        "meshes": [
+          {
+            "name": "Right supraspinatus",
+            "fma": "FMA32544",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień podłopatkowy",
+        "baseLatin": "Musculus subscapularis",
+        "name": "Mięsień podłopatkowy lewy",
+        "latin": "Musculus subscapularis sinister",
+        "group": "Obręcz barkowa",
+        "deep": true,
+        "level": 2,
+        "location": "Przednia, żebrowa powierzchnia łopatki.",
+        "anatomy": "Szeroki mięsień stożka rotatorów.",
+        "functionText": "Obraca ramię do wewnątrz i stabilizuje staw.",
+        "origin": "Dół podłopatkowy.",
+        "insertion": "Guzek mniejszy kości ramiennej.",
+        "id": "cialo-left-subscapularis",
+        "source": "left subscapularis",
+        "meshes": [
+          {
+            "name": "Left subscapularis",
+            "fma": "FMA13415",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień podłopatkowy",
+        "baseLatin": "Musculus subscapularis",
+        "name": "Mięsień podłopatkowy prawy",
+        "latin": "Musculus subscapularis dexter",
+        "group": "Obręcz barkowa",
+        "deep": true,
+        "level": 2,
+        "location": "Przednia, żebrowa powierzchnia łopatki.",
+        "anatomy": "Szeroki mięsień stożka rotatorów.",
+        "functionText": "Obraca ramię do wewnątrz i stabilizuje staw.",
+        "origin": "Dół podłopatkowy.",
+        "insertion": "Guzek mniejszy kości ramiennej.",
+        "id": "cialo-right-subscapularis",
+        "source": "right subscapularis",
+        "meshes": [
+          {
+            "name": "Right subscapularis",
+            "fma": "FMA13414",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień dwugłowy ramienia",
+        "baseLatin": "Musculus biceps brachii",
+        "name": "Mięsień dwugłowy ramienia lewy",
+        "latin": "Musculus biceps brachii sinister",
+        "group": "Ramię",
+        "deep": false,
+        "level": 0,
+        "location": "Powierzchownie z przodu ramienia.",
+        "anatomy": "Głowa długa i krótka tworzą wspólny brzusiec.",
+        "functionText": "Odwraca przedramię i zgina staw łokciowy.",
+        "origin": "Guzek nadpanewkowy i wyrostek kruczy łopatki.",
+        "insertion": "Guzowatość kości promieniowej i rozcięgno mięśnia dwugłowego.",
+        "id": "cialo-left-biceps-brachii",
+        "source": "left biceps brachii",
+        "meshes": [
+          {
+            "name": "Long head of left biceps brachii",
+            "fma": "FMA37687",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Short head of left biceps brachii",
+            "fma": "FMA37685",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień dwugłowy ramienia",
+        "baseLatin": "Musculus biceps brachii",
+        "name": "Mięsień dwugłowy ramienia prawy",
+        "latin": "Musculus biceps brachii dexter",
+        "group": "Ramię",
+        "deep": false,
+        "level": 0,
+        "location": "Powierzchownie z przodu ramienia.",
+        "anatomy": "Głowa długa i krótka tworzą wspólny brzusiec.",
+        "functionText": "Odwraca przedramię i zgina staw łokciowy.",
+        "origin": "Guzek nadpanewkowy i wyrostek kruczy łopatki.",
+        "insertion": "Guzowatość kości promieniowej i rozcięgno mięśnia dwugłowego.",
+        "id": "cialo-right-biceps-brachii",
+        "source": "right biceps brachii",
+        "meshes": [
+          {
+            "name": "Long head of right biceps brachii",
+            "fma": "FMA37686",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Short head of right biceps brachii",
+            "fma": "FMA37684",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień trójgłowy ramienia",
+        "baseLatin": "Musculus triceps brachii",
+        "name": "Mięsień trójgłowy ramienia lewy",
+        "latin": "Musculus triceps brachii sinister",
+        "group": "Ramię",
+        "deep": false,
+        "level": 0,
+        "location": "Tylna strona ramienia.",
+        "anatomy": "Głowy długa, boczna i przyśrodkowa.",
+        "functionText": "Prostuje staw łokciowy.",
+        "origin": "Guzek podpanewkowy oraz tylna powierzchnia kości ramiennej po obu stronach bruzdy nerwu promieniowego.",
+        "insertion": "Wyrostek łokciowy kości łokciowej.",
+        "id": "cialo-left-triceps-brachii",
+        "source": "left triceps brachii",
+        "meshes": [
+          {
+            "name": "Lateral head of left triceps brachii",
+            "fma": "FMA37698",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Long head of left triceps brachii",
+            "fma": "FMA37700",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Medial head of left triceps brachii",
+            "fma": "FMA37696",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień trójgłowy ramienia",
+        "baseLatin": "Musculus triceps brachii",
+        "name": "Mięsień trójgłowy ramienia prawy",
+        "latin": "Musculus triceps brachii dexter",
+        "group": "Ramię",
+        "deep": false,
+        "level": 0,
+        "location": "Tylna strona ramienia.",
+        "anatomy": "Głowy długa, boczna i przyśrodkowa.",
+        "functionText": "Prostuje staw łokciowy.",
+        "origin": "Guzek podpanewkowy oraz tylna powierzchnia kości ramiennej po obu stronach bruzdy nerwu promieniowego.",
+        "insertion": "Wyrostek łokciowy kości łokciowej.",
+        "id": "cialo-right-triceps-brachii",
+        "source": "right triceps brachii",
+        "meshes": [
+          {
+            "name": "Lateral head of right triceps brachii",
+            "fma": "FMA37697",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Long head of right triceps brachii",
+            "fma": "FMA37699",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Medial head of right triceps brachii",
+            "fma": "FMA37695",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień ramienny",
+        "baseLatin": "Musculus brachialis",
+        "name": "Mięsień ramienny lewy",
+        "latin": "Musculus brachialis sinister",
+        "group": "Ramię",
+        "deep": true,
+        "level": 2,
+        "location": "Głęboko z przodu ramienia.",
+        "anatomy": "Brzusiec leży pod mięśniem dwugłowym.",
+        "functionText": "Zgina staw łokciowy także przy nawróconym przedramieniu.",
+        "origin": "Przednia część dalszej połowy kości ramiennej.",
+        "insertion": "Guzowatość i wyrostek dziobiasty kości łokciowej.",
+        "id": "cialo-left-brachialis",
+        "source": "left brachialis",
+        "meshes": [
+          {
+            "name": "Left brachialis",
+            "fma": "FMA37669",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień ramienny",
+        "baseLatin": "Musculus brachialis",
+        "name": "Mięsień ramienny prawy",
+        "latin": "Musculus brachialis dexter",
+        "group": "Ramię",
+        "deep": true,
+        "level": 2,
+        "location": "Głęboko z przodu ramienia.",
+        "anatomy": "Brzusiec leży pod mięśniem dwugłowym.",
+        "functionText": "Zgina staw łokciowy także przy nawróconym przedramieniu.",
+        "origin": "Przednia część dalszej połowy kości ramiennej.",
+        "insertion": "Guzowatość i wyrostek dziobiasty kości łokciowej.",
+        "id": "cialo-right-brachialis",
+        "source": "right brachialis",
+        "meshes": [
+          {
+            "name": "Right brachialis",
+            "fma": "FMA37668",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień ramienno-promieniowy",
+        "baseLatin": "Musculus brachioradialis",
+        "name": "Mięsień ramienno-promieniowy lewy",
+        "latin": "Musculus brachioradialis sinister",
+        "group": "Przedramię",
+        "deep": false,
+        "level": 0,
+        "location": "Promieniowa strona przedramienia.",
+        "anatomy": "Długi brzusiec i ścięgno kończące się przed nadgarstkiem.",
+        "functionText": "Zgina łokieć, szczególnie w położeniu pośrednim przedramienia.",
+        "origin": "Grzebień nadkłykciowy boczny kości ramiennej.",
+        "insertion": "Dalsza część kości promieniowej nad wyrostkiem rylcowatym.",
+        "id": "cialo-left-brachioradialis",
+        "source": "left brachioradialis",
+        "meshes": [
+          {
+            "name": "Left brachioradialis",
+            "fma": "FMA38487",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień ramienno-promieniowy",
+        "baseLatin": "Musculus brachioradialis",
+        "name": "Mięsień ramienno-promieniowy prawy",
+        "latin": "Musculus brachioradialis dexter",
+        "group": "Przedramię",
+        "deep": false,
+        "level": 0,
+        "location": "Promieniowa strona przedramienia.",
+        "anatomy": "Długi brzusiec i ścięgno kończące się przed nadgarstkiem.",
+        "functionText": "Zgina łokieć, szczególnie w położeniu pośrednim przedramienia.",
+        "origin": "Grzebień nadkłykciowy boczny kości ramiennej.",
+        "insertion": "Dalsza część kości promieniowej nad wyrostkiem rylcowatym.",
+        "id": "cialo-right-brachioradialis",
+        "source": "right brachioradialis",
+        "meshes": [
+          {
+            "name": "Right brachioradialis",
+            "fma": "FMA38486",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień nawrotny czworoboczny",
+        "baseLatin": "Musculus pronator quadratus",
+        "name": "Mięsień nawrotny czworoboczny lewy",
+        "latin": "Musculus pronator quadratus sinister",
+        "group": "Przedramię",
+        "deep": true,
+        "level": 2,
+        "location": "Głęboko nad nadgarstkiem od strony dłoniowej.",
+        "anatomy": "Płaski mięsień łączący obie kości przedramienia.",
+        "functionText": "Nawraca przedramię.",
+        "origin": "Dalszy odcinek przedniej powierzchni kości łokciowej.",
+        "insertion": "Dalszy odcinek przedniej powierzchni kości promieniowej.",
+        "id": "cialo-left-pronator-quadratus",
+        "source": "left pronator quadratus",
+        "meshes": [
+          {
+            "name": "Left pronator quadratus",
+            "fma": "FMA38455",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień nawrotny czworoboczny",
+        "baseLatin": "Musculus pronator quadratus",
+        "name": "Mięsień nawrotny czworoboczny prawy",
+        "latin": "Musculus pronator quadratus dexter",
+        "group": "Przedramię",
+        "deep": true,
+        "level": 2,
+        "location": "Głęboko nad nadgarstkiem od strony dłoniowej.",
+        "anatomy": "Płaski mięsień łączący obie kości przedramienia.",
+        "functionText": "Nawraca przedramię.",
+        "origin": "Dalszy odcinek przedniej powierzchni kości łokciowej.",
+        "insertion": "Dalszy odcinek przedniej powierzchni kości promieniowej.",
+        "id": "cialo-right-pronator-quadratus",
+        "source": "right pronator quadratus",
+        "meshes": [
+          {
+            "name": "Right pronator quadratus",
+            "fma": "FMA38454",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień odwodziciel krótki kciuka",
+        "baseLatin": "Musculus abductor pollicis brevis",
+        "name": "Mięsień odwodziciel krótki kciuka lewy",
+        "latin": "Musculus abductor pollicis brevis sinister",
+        "group": "Dłoń",
+        "deep": false,
+        "level": 0,
+        "location": "Powierzchownie w obrębie kłębu kciuka.",
+        "anatomy": "Krótki mięsień po stronie promieniowej dłoni.",
+        "functionText": "Odwodzi kciuk prostopadle do płaszczyzny dłoni.",
+        "origin": "Troczek zginaczy oraz guzki kości łódeczkowatej i czworobocznej większej.",
+        "insertion": "Boczna strona podstawy paliczka bliższego kciuka.",
+        "id": "cialo-left-abductor-pollicis-brevis",
+        "source": "left abductor pollicis brevis",
+        "meshes": [
+          {
+            "name": "Left abductor pollicis brevis",
+            "fma": "FMA37387",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień odwodziciel krótki kciuka",
+        "baseLatin": "Musculus abductor pollicis brevis",
+        "name": "Mięsień odwodziciel krótki kciuka prawy",
+        "latin": "Musculus abductor pollicis brevis dexter",
+        "group": "Dłoń",
+        "deep": false,
+        "level": 0,
+        "location": "Powierzchownie w obrębie kłębu kciuka.",
+        "anatomy": "Krótki mięsień po stronie promieniowej dłoni.",
+        "functionText": "Odwodzi kciuk prostopadle do płaszczyzny dłoni.",
+        "origin": "Troczek zginaczy oraz guzki kości łódeczkowatej i czworobocznej większej.",
+        "insertion": "Boczna strona podstawy paliczka bliższego kciuka.",
+        "id": "cialo-right-abductor-pollicis-brevis",
+        "source": "right abductor pollicis brevis",
+        "meshes": [
+          {
+            "name": "Right abductor pollicis brevis",
+            "fma": "FMA37386",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień przywodziciel kciuka",
+        "baseLatin": "Musculus adductor pollicis",
+        "name": "Mięsień przywodziciel kciuka lewy",
+        "latin": "Musculus adductor pollicis sinister",
+        "group": "Dłoń",
+        "deep": true,
+        "level": 2,
+        "location": "Głęboka część dłoni.",
+        "anatomy": "Głowa skośna oraz głowa poprzeczna.",
+        "functionText": "Przywodzi kciuk i wspomaga chwyt szczypcowy.",
+        "origin": "Kość główkowata oraz okolice podstaw II–III i trzon III kości śródręcza.",
+        "insertion": "Przyśrodkowa strona podstawy paliczka bliższego kciuka.",
+        "id": "cialo-left-adductor-pollicis",
+        "source": "left adductor pollicis",
+        "meshes": [
+          {
+            "name": "Oblique head of left adductor pollicis",
+            "fma": "FMA46122",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Transverse head of left adductor pollicis",
+            "fma": "FMA46124",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień przywodziciel kciuka",
+        "baseLatin": "Musculus adductor pollicis",
+        "name": "Mięsień przywodziciel kciuka prawy",
+        "latin": "Musculus adductor pollicis dexter",
+        "group": "Dłoń",
+        "deep": true,
+        "level": 2,
+        "location": "Głęboka część dłoni.",
+        "anatomy": "Głowa skośna oraz głowa poprzeczna.",
+        "functionText": "Przywodzi kciuk i wspomaga chwyt szczypcowy.",
+        "origin": "Kość główkowata oraz okolice podstaw II–III i trzon III kości śródręcza.",
+        "insertion": "Przyśrodkowa strona podstawy paliczka bliższego kciuka.",
+        "id": "cialo-right-adductor-pollicis",
+        "source": "right adductor pollicis",
+        "meshes": [
+          {
+            "name": "Oblique head of right adductor pollicis",
+            "fma": "FMA46121",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Transverse head of right adductor pollicis",
+            "fma": "FMA46123",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień pośladkowy wielki",
+        "baseLatin": "Musculus gluteus maximus",
+        "name": "Mięsień pośladkowy wielki lewy",
+        "latin": "Musculus gluteus maximus sinister",
+        "group": "Pośladki",
+        "deep": false,
+        "level": 0,
+        "location": "Powierzchowna część pośladka.",
+        "anatomy": "Masywny mięsień o skośnym przebiegu włókien.",
+        "functionText": "Prostuje i obraca udo na zewnątrz.",
+        "origin": "Tylne biodro, kości krzyżowa i guziczna oraz więzadło krzyżowo-guzowe.",
+        "insertion": "Pasmo biodrowo-piszczelowe i guzowatość pośladkowa kości udowej.",
+        "id": "cialo-left-gluteus-maximus",
+        "source": "left gluteus maximus",
+        "meshes": [
+          {
+            "name": "Left gluteus maximus",
+            "fma": "FMA22329",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień pośladkowy wielki",
+        "baseLatin": "Musculus gluteus maximus",
+        "name": "Mięsień pośladkowy wielki prawy",
+        "latin": "Musculus gluteus maximus dexter",
+        "group": "Pośladki",
+        "deep": false,
+        "level": 0,
+        "location": "Powierzchowna część pośladka.",
+        "anatomy": "Masywny mięsień o skośnym przebiegu włókien.",
+        "functionText": "Prostuje i obraca udo na zewnątrz.",
+        "origin": "Tylne biodro, kości krzyżowa i guziczna oraz więzadło krzyżowo-guzowe.",
+        "insertion": "Pasmo biodrowo-piszczelowe i guzowatość pośladkowa kości udowej.",
+        "id": "cialo-right-gluteus-maximus",
+        "source": "right gluteus maximus",
+        "meshes": [
+          {
+            "name": "Right gluteus maximus",
+            "fma": "FMA22328",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień pośladkowy mały",
+        "baseLatin": "Musculus gluteus minimus",
+        "name": "Mięsień pośladkowy mały lewy",
+        "latin": "Musculus gluteus minimus sinister",
+        "group": "Pośladki",
+        "deep": true,
+        "level": 2,
+        "location": "Pod mięśniem pośladkowym średnim.",
+        "anatomy": "Wachlarzowaty mięsień bocznej części biodra.",
+        "functionText": "Odwodzi udo i stabilizuje miednicę na nodze podporowej.",
+        "origin": "Zewnętrzna powierzchnia kości biodrowej między kresami pośladkowymi przednią i dolną.",
+        "insertion": "Przednia powierzchnia krętarza większego.",
+        "id": "cialo-left-gluteus-minimus",
+        "source": "left gluteus minimus",
+        "meshes": [
+          {
+            "name": "Left gluteus minimus",
+            "fma": "FMA22333",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień pośladkowy mały",
+        "baseLatin": "Musculus gluteus minimus",
+        "name": "Mięsień pośladkowy mały prawy",
+        "latin": "Musculus gluteus minimus dexter",
+        "group": "Pośladki",
+        "deep": true,
+        "level": 2,
+        "location": "Pod mięśniem pośladkowym średnim.",
+        "anatomy": "Wachlarzowaty mięsień bocznej części biodra.",
+        "functionText": "Odwodzi udo i stabilizuje miednicę na nodze podporowej.",
+        "origin": "Zewnętrzna powierzchnia kości biodrowej między kresami pośladkowymi przednią i dolną.",
+        "insertion": "Przednia powierzchnia krętarza większego.",
+        "id": "cialo-right-gluteus-minimus",
+        "source": "right gluteus minimus",
+        "meshes": [
+          {
+            "name": "Right gluteus minimus",
+            "fma": "FMA22332",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień krawiecki",
+        "baseLatin": "Musculus sartorius",
+        "name": "Mięsień krawiecki lewy",
+        "latin": "Musculus sartorius sinister",
+        "group": "Udo",
+        "deep": false,
+        "level": 0,
+        "location": "Skośnie przez przednią powierzchnię uda.",
+        "anatomy": "Długi, wąski brzusiec.",
+        "functionText": "Zgina biodro i kolano, odwodzi i obraca udo na zewnątrz.",
+        "origin": "Kolec biodrowy przedni górny.",
+        "insertion": "Przyśrodkowa część bliższej piszczeli, w obrębie gęsiej stopki.",
+        "id": "cialo-left-sartorius",
+        "source": "left sartorius",
+        "meshes": [
+          {
+            "name": "Left sartorius",
+            "fma": "FMA22355",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień krawiecki",
+        "baseLatin": "Musculus sartorius",
+        "name": "Mięsień krawiecki prawy",
+        "latin": "Musculus sartorius dexter",
+        "group": "Udo",
+        "deep": false,
+        "level": 0,
+        "location": "Skośnie przez przednią powierzchnię uda.",
+        "anatomy": "Długi, wąski brzusiec.",
+        "functionText": "Zgina biodro i kolano, odwodzi i obraca udo na zewnątrz.",
+        "origin": "Kolec biodrowy przedni górny.",
+        "insertion": "Przyśrodkowa część bliższej piszczeli, w obrębie gęsiej stopki.",
+        "id": "cialo-right-sartorius",
+        "source": "right sartorius",
+        "meshes": [
+          {
+            "name": "Right sartorius",
+            "fma": "FMA22354",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień prosty uda",
+        "baseLatin": "Musculus rectus femoris",
+        "name": "Mięsień prosty uda lewy",
+        "latin": "Musculus rectus femoris sinister",
+        "group": "Udo",
+        "deep": false,
+        "level": 0,
+        "location": "Powierzchownie na przedniej stronie uda.",
+        "anatomy": "Dwustawowa część mięśnia czworogłowego uda.",
+        "functionText": "Prostuje kolano i zgina biodro.",
+        "origin": "Kolec biodrowy przedni dolny i okolica nadpanewkowa.",
+        "insertion": "Rzepka, a przez więzadło rzepki guzowatość piszczeli.",
+        "id": "cialo-left-rectus-femoris",
+        "source": "left rectus femoris",
+        "meshes": [
+          {
+            "name": "Left rectus femoris",
+            "fma": "FMA38929",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień prosty uda",
+        "baseLatin": "Musculus rectus femoris",
+        "name": "Mięsień prosty uda prawy",
+        "latin": "Musculus rectus femoris dexter",
+        "group": "Udo",
+        "deep": false,
+        "level": 0,
+        "location": "Powierzchownie na przedniej stronie uda.",
+        "anatomy": "Dwustawowa część mięśnia czworogłowego uda.",
+        "functionText": "Prostuje kolano i zgina biodro.",
+        "origin": "Kolec biodrowy przedni dolny i okolica nadpanewkowa.",
+        "insertion": "Rzepka, a przez więzadło rzepki guzowatość piszczeli.",
+        "id": "cialo-right-rectus-femoris",
+        "source": "right rectus femoris",
+        "meshes": [
+          {
+            "name": "Right rectus femoris",
+            "fma": "FMA38928",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień obszerny pośredni",
+        "baseLatin": "Musculus vastus intermedius",
+        "name": "Mięsień obszerny pośredni lewy",
+        "latin": "Musculus vastus intermedius sinister",
+        "group": "Udo",
+        "deep": true,
+        "level": 2,
+        "location": "Przednio-boczna powierzchnia trzonu kości udowej pod mięśniem prostym uda.",
+        "anatomy": "Głęboka część mięśnia czworogłowego uda.",
+        "functionText": "Prostuje staw kolanowy.",
+        "origin": "Przednia i boczna część trzonu kości udowej.",
+        "insertion": "Rzepka, a przez więzadło rzepki guzowatość piszczeli.",
+        "id": "cialo-left-vastus-intermedius",
+        "source": "left vastus intermedius",
+        "meshes": [
+          {
+            "name": "Left vastus intermedius",
+            "fma": "FMA38935",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień obszerny pośredni",
+        "baseLatin": "Musculus vastus intermedius",
+        "name": "Mięsień obszerny pośredni prawy",
+        "latin": "Musculus vastus intermedius dexter",
+        "group": "Udo",
+        "deep": true,
+        "level": 2,
+        "location": "Przednio-boczna powierzchnia trzonu kości udowej pod mięśniem prostym uda.",
+        "anatomy": "Głęboka część mięśnia czworogłowego uda.",
+        "functionText": "Prostuje staw kolanowy.",
+        "origin": "Przednia i boczna część trzonu kości udowej.",
+        "insertion": "Rzepka, a przez więzadło rzepki guzowatość piszczeli.",
+        "id": "cialo-right-vastus-intermedius",
+        "source": "right vastus intermedius",
+        "meshes": [
+          {
+            "name": "Right vastus intermedius",
+            "fma": "FMA38934",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień piszczelowy przedni",
+        "baseLatin": "Musculus tibialis anterior",
+        "name": "Mięsień piszczelowy przedni lewy",
+        "latin": "Musculus tibialis anterior sinister",
+        "group": "Podudzie",
+        "deep": false,
+        "level": 0,
+        "location": "Przedni przedział podudzia.",
+        "anatomy": "Ścięgno przechodzi pod troczkami prostowników.",
+        "functionText": "Zgina grzbietowo i odwraca stopę.",
+        "origin": "Kłykieć boczny i górna część powierzchni bocznej piszczeli oraz błona międzykostna.",
+        "insertion": "Kość klinowata przyśrodkowa i podstawa I kości śródstopia.",
+        "id": "cialo-left-tibialis-anterior",
+        "source": "left tibialis anterior",
+        "meshes": [
+          {
+            "name": "Left tibialis anterior",
+            "fma": "FMA22545",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień piszczelowy przedni",
+        "baseLatin": "Musculus tibialis anterior",
+        "name": "Mięsień piszczelowy przedni prawy",
+        "latin": "Musculus tibialis anterior dexter",
+        "group": "Podudzie",
+        "deep": false,
+        "level": 0,
+        "location": "Przedni przedział podudzia.",
+        "anatomy": "Ścięgno przechodzi pod troczkami prostowników.",
+        "functionText": "Zgina grzbietowo i odwraca stopę.",
+        "origin": "Kłykieć boczny i górna część powierzchni bocznej piszczeli oraz błona międzykostna.",
+        "insertion": "Kość klinowata przyśrodkowa i podstawa I kości śródstopia.",
+        "id": "cialo-right-tibialis-anterior",
+        "source": "right tibialis anterior",
+        "meshes": [
+          {
+            "name": "Right tibialis anterior",
+            "fma": "FMA22544",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień brzuchaty łydki",
+        "baseLatin": "Musculus gastrocnemius",
+        "name": "Mięsień brzuchaty łydki lewy",
+        "latin": "Musculus gastrocnemius sinister",
+        "group": "Podudzie",
+        "deep": false,
+        "level": 0,
+        "location": "Powierzchownie z tyłu podudzia.",
+        "anatomy": "Głowy przyśrodkowa i boczna przechodzą w ścięgno piętowe.",
+        "functionText": "Zgina podeszwowo stopę i pomaga zginać kolano.",
+        "origin": "Okolice obu kłykci kości udowej.",
+        "insertion": "Guz piętowy przez ścięgno piętowe.",
+        "id": "cialo-left-gastrocnemius",
+        "source": "left gastrocnemius",
+        "meshes": [
+          {
+            "name": "Lateral head of left gastrocnemius",
+            "fma": "FMA45961",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Medial head of left gastrocnemius",
+            "fma": "FMA45958",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień brzuchaty łydki",
+        "baseLatin": "Musculus gastrocnemius",
+        "name": "Mięsień brzuchaty łydki prawy",
+        "latin": "Musculus gastrocnemius dexter",
+        "group": "Podudzie",
+        "deep": false,
+        "level": 0,
+        "location": "Powierzchownie z tyłu podudzia.",
+        "anatomy": "Głowy przyśrodkowa i boczna przechodzą w ścięgno piętowe.",
+        "functionText": "Zgina podeszwowo stopę i pomaga zginać kolano.",
+        "origin": "Okolice obu kłykci kości udowej.",
+        "insertion": "Guz piętowy przez ścięgno piętowe.",
+        "id": "cialo-right-gastrocnemius",
+        "source": "right gastrocnemius",
+        "meshes": [
+          {
+            "name": "Lateral head of right gastrocnemius",
+            "fma": "FMA45960",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Medial head of right gastrocnemius",
+            "fma": "FMA45957",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień płaszczkowaty",
+        "baseLatin": "Musculus soleus",
+        "name": "Mięsień płaszczkowaty lewy",
+        "latin": "Musculus soleus sinister",
+        "group": "Podudzie",
+        "deep": true,
+        "level": 2,
+        "location": "Z tyłu podudzia pod mięśniem brzuchatym łydki.",
+        "anatomy": "Szeroki mięsień tworzący z mięśniem brzuchatym trójgłowy łydki.",
+        "functionText": "Zgina podeszwowo stopę i stabilizuje ciało w staniu.",
+        "origin": "Tylna bliższa strzałka, kresa mięśnia płaszczkowatego piszczeli i łuk ścięgnisty.",
+        "insertion": "Guz piętowy przez ścięgno piętowe.",
+        "id": "cialo-left-soleus",
+        "source": "left soleus",
+        "meshes": [
+          {
+            "name": "Left soleus",
+            "fma": "FMA22559",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień płaszczkowaty",
+        "baseLatin": "Musculus soleus",
+        "name": "Mięsień płaszczkowaty prawy",
+        "latin": "Musculus soleus dexter",
+        "group": "Podudzie",
+        "deep": true,
+        "level": 2,
+        "location": "Z tyłu podudzia pod mięśniem brzuchatym łydki.",
+        "anatomy": "Szeroki mięsień tworzący z mięśniem brzuchatym trójgłowy łydki.",
+        "functionText": "Zgina podeszwowo stopę i stabilizuje ciało w staniu.",
+        "origin": "Tylna bliższa strzałka, kresa mięśnia płaszczkowatego piszczeli i łuk ścięgnisty.",
+        "insertion": "Guz piętowy przez ścięgno piętowe.",
+        "id": "cialo-right-soleus",
+        "source": "right soleus",
+        "meshes": [
+          {
+            "name": "Right soleus",
+            "fma": "FMA22558",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień odwodziciel palucha",
+        "baseLatin": "Musculus abductor hallucis",
+        "name": "Mięsień odwodziciel palucha lewy",
+        "latin": "Musculus abductor hallucis sinister",
+        "group": "Stopa",
+        "deep": false,
+        "level": 0,
+        "location": "Przyśrodkowy brzeg podeszwy.",
+        "anatomy": "Podłużny brzusiec w powierzchownej warstwie podeszwy.",
+        "functionText": "Odwodzi i wspomaga zgięcie palucha.",
+        "origin": "Wyrostek przyśrodkowy guza piętowego, rozcięgno podeszwowe i troczek zginaczy.",
+        "insertion": "Przyśrodkowa strona podstawy paliczka bliższego palucha.",
+        "id": "cialo-left-abductor-hallucis",
+        "source": "left abductor hallucis",
+        "meshes": [
+          {
+            "name": "Left abductor hallucis",
+            "fma": "FMA37460",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień odwodziciel palucha",
+        "baseLatin": "Musculus abductor hallucis",
+        "name": "Mięsień odwodziciel palucha prawy",
+        "latin": "Musculus abductor hallucis dexter",
+        "group": "Stopa",
+        "deep": false,
+        "level": 0,
+        "location": "Przyśrodkowy brzeg podeszwy.",
+        "anatomy": "Podłużny brzusiec w powierzchownej warstwie podeszwy.",
+        "functionText": "Odwodzi i wspomaga zgięcie palucha.",
+        "origin": "Wyrostek przyśrodkowy guza piętowego, rozcięgno podeszwowe i troczek zginaczy.",
+        "insertion": "Przyśrodkowa strona podstawy paliczka bliższego palucha.",
+        "id": "cialo-right-abductor-hallucis",
+        "source": "right abductor hallucis",
+        "meshes": [
+          {
+            "name": "Right abductor hallucis",
+            "fma": "FMA37459",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień czworoboczny podeszwy",
+        "baseLatin": "Musculus quadratus plantae",
+        "name": "Mięsień czworoboczny podeszwy lewy",
+        "latin": "Musculus quadratus plantae sinister",
+        "group": "Stopa",
+        "deep": true,
+        "level": 2,
+        "location": "Druga warstwa podeszwy.",
+        "anatomy": "Głowy przyśrodkowa i boczna biegną od kości piętowej.",
+        "functionText": "Wspomaga zginacz długi palców i koryguje kierunek jego pociągania.",
+        "origin": "Powierzchnia podeszwowa kości piętowej.",
+        "insertion": "Ścięgno zginacza długiego palców.",
+        "id": "cialo-left-quadratus-plantae",
+        "source": "left quadratus plantae",
+        "meshes": [
+          {
+            "name": "Quadratus plantae muscle.l",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień czworoboczny podeszwy",
+        "baseLatin": "Musculus quadratus plantae",
+        "name": "Mięsień czworoboczny podeszwy prawy",
+        "latin": "Musculus quadratus plantae dexter",
+        "group": "Stopa",
+        "deep": true,
+        "level": 2,
+        "location": "Druga warstwa podeszwy.",
+        "anatomy": "Głowy przyśrodkowa i boczna biegną od kości piętowej.",
+        "functionText": "Wspomaga zginacz długi palców i koryguje kierunek jego pociągania.",
+        "origin": "Powierzchnia podeszwowa kości piętowej.",
+        "insertion": "Ścięgno zginacza długiego palców.",
+        "id": "cialo-right-quadratus-plantae",
+        "source": "right quadratus plantae",
+        "meshes": [
+          {
+            "name": "Quadratus plantae muscle.r",
+            "source": "Z-Anatomy"
+          }
+        ]
+      }
+    ],
+    "missing": []
+  },
+  "twarz": {
+    "file": "models/twarz.glb",
+    "items": [
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień okrężny oka",
+        "baseLatin": "Musculus orbicularis oculi",
+        "name": "Mięsień okrężny oka lewy",
+        "latin": "Musculus orbicularis oculi sinister",
+        "group": "Mimika",
+        "deep": false,
+        "level": 0,
+        "location": "Wokół szpary powiek.",
+        "anatomy": "Części oczodołowa, powiekowa i łzowa.",
+        "functionText": "Zamyka powieki. Część oczodołowa odpowiada za silne mrużenie.",
+        "origin": "Przyśrodkowy brzeg oczodołu i więzadło powiekowe przyśrodkowe.",
+        "insertion": "Skóra i struktury powiek oraz boczne szwy powiekowe.",
+        "id": "twarz-left-orbicularis-oculi",
+        "source": "left orbicularis oculi",
+        "meshes": [
+          {
+            "name": "Left orbital part of orbicularis oculi",
+            "source": "Z-Anatomy"
+          },
+          {
+            "name": "Left palpebral part of orbicularis oculi",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień okrężny oka",
+        "baseLatin": "Musculus orbicularis oculi",
+        "name": "Mięsień okrężny oka prawy",
+        "latin": "Musculus orbicularis oculi dexter",
+        "group": "Mimika",
+        "deep": false,
+        "level": 0,
+        "location": "Wokół szpary powiek.",
+        "anatomy": "Części oczodołowa, powiekowa i łzowa.",
+        "functionText": "Zamyka powieki. Część oczodołowa odpowiada za silne mrużenie.",
+        "origin": "Przyśrodkowy brzeg oczodołu i więzadło powiekowe przyśrodkowe.",
+        "insertion": "Skóra i struktury powiek oraz boczne szwy powiekowe.",
+        "id": "twarz-right-orbicularis-oculi",
+        "source": "right orbicularis oculi",
+        "meshes": [
+          {
+            "name": "Right orbital part of orbicularis oculi",
+            "source": "Z-Anatomy"
+          },
+          {
+            "name": "Right palpebral part of orbicularis oculi",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "",
+        "latinAliases": [],
+        "baseName": "Mięsień okrężny ust",
+        "baseLatin": "Musculus orbicularis oris",
+        "name": "Mięsień okrężny ust",
+        "latin": "Musculus orbicularis oris",
+        "group": "Mimika",
+        "deep": false,
+        "level": 0,
+        "location": "Wokół szpary ust.",
+        "anatomy": "Włókna własne i włókna dochodzące z sąsiednich mięśni.",
+        "functionText": "Zamyka szparę ust i wysuwa wargi.",
+        "origin": "Kąty ust i sąsiednie mięśnie mimiczne.",
+        "insertion": "Skóra i błona śluzowa warg.",
+        "id": "twarz-orbicularis-oris",
+        "source": "orbicularis oris",
+        "meshes": [
+          {
+            "name": "Left orbicularis oris",
+            "source": "Z-Anatomy"
+          },
+          {
+            "name": "Right orbicularis oris",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień jarzmowy większy",
+        "baseLatin": "Musculus zygomaticus major",
+        "name": "Mięsień jarzmowy większy lewy",
+        "latin": "Musculus zygomaticus major sinister",
+        "group": "Mimika",
+        "deep": false,
+        "level": 0,
+        "location": "Skośnie w powierzchownej warstwie policzka.",
+        "anatomy": "Biegnie bocznie od mięśnia jarzmowego mniejszego.",
+        "functionText": "Unosi i odciąga bocznie kąt ust przy uśmiechu.",
+        "origin": "Boczna powierzchnia kości jarzmowej.",
+        "insertion": "Kąt ust.",
+        "id": "twarz-left-zygomaticus-major",
+        "source": "left zygomaticus major",
+        "meshes": [
+          {
+            "name": "Left zygomaticus major",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień jarzmowy większy",
+        "baseLatin": "Musculus zygomaticus major",
+        "name": "Mięsień jarzmowy większy prawy",
+        "latin": "Musculus zygomaticus major dexter",
+        "group": "Mimika",
+        "deep": false,
+        "level": 0,
+        "location": "Skośnie w powierzchownej warstwie policzka.",
+        "anatomy": "Biegnie bocznie od mięśnia jarzmowego mniejszego.",
+        "functionText": "Unosi i odciąga bocznie kąt ust przy uśmiechu.",
+        "origin": "Boczna powierzchnia kości jarzmowej.",
+        "insertion": "Kąt ust.",
+        "id": "twarz-right-zygomaticus-major",
+        "source": "right zygomaticus major",
+        "meshes": [
+          {
+            "name": "Right zygomaticus major",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień jarzmowy mniejszy",
+        "baseLatin": "Musculus zygomaticus minor",
+        "name": "Mięsień jarzmowy mniejszy lewy",
+        "latin": "Musculus zygomaticus minor sinister",
+        "group": "Mimika",
+        "deep": false,
+        "level": 0,
+        "location": "Między kością jarzmową a górną wargą.",
+        "anatomy": "Wąski pas włókien położony przyśrodkowo od jarzmowego większego.",
+        "functionText": "Unosi górną wargę.",
+        "origin": "Przednia część kości jarzmowej.",
+        "insertion": "Skóra górnej wargi.",
+        "id": "twarz-left-zygomaticus-minor",
+        "source": "left zygomaticus minor",
+        "meshes": [
+          {
+            "name": "Left zygomaticus minor",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień jarzmowy mniejszy",
+        "baseLatin": "Musculus zygomaticus minor",
+        "name": "Mięsień jarzmowy mniejszy prawy",
+        "latin": "Musculus zygomaticus minor dexter",
+        "group": "Mimika",
+        "deep": false,
+        "level": 0,
+        "location": "Między kością jarzmową a górną wargą.",
+        "anatomy": "Wąski pas włókien położony przyśrodkowo od jarzmowego większego.",
+        "functionText": "Unosi górną wargę.",
+        "origin": "Przednia część kości jarzmowej.",
+        "insertion": "Skóra górnej wargi.",
+        "id": "twarz-right-zygomaticus-minor",
+        "source": "right zygomaticus minor",
+        "meshes": [
+          {
+            "name": "Right zygomaticus minor",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień śmiechowy",
+        "baseLatin": "Musculus risorius",
+        "name": "Mięsień śmiechowy lewy",
+        "latin": "Musculus risorius sinister",
+        "group": "Mimika",
+        "deep": false,
+        "level": 0,
+        "location": "Powierzchownie po boku ust.",
+        "anatomy": "Cienki, zmienny pas o przebiegu poprzecznym.",
+        "functionText": "Pociąga kąt ust bocznie.",
+        "origin": "Powięź w okolicy przyuszniczo-żwaczowej.",
+        "insertion": "Kąt ust.",
+        "id": "twarz-left-risorius",
+        "source": "left risorius",
+        "meshes": [
+          {
+            "name": "Left risorius",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień śmiechowy",
+        "baseLatin": "Musculus risorius",
+        "name": "Mięsień śmiechowy prawy",
+        "latin": "Musculus risorius dexter",
+        "group": "Mimika",
+        "deep": false,
+        "level": 0,
+        "location": "Powierzchownie po boku ust.",
+        "anatomy": "Cienki, zmienny pas o przebiegu poprzecznym.",
+        "functionText": "Pociąga kąt ust bocznie.",
+        "origin": "Powięź w okolicy przyuszniczo-żwaczowej.",
+        "insertion": "Kąt ust.",
+        "id": "twarz-right-risorius",
+        "source": "right risorius",
+        "meshes": [
+          {
+            "name": "Right risorius",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień bródkowy",
+        "baseLatin": "Musculus mentalis",
+        "name": "Mięsień bródkowy lewy",
+        "latin": "Musculus mentalis sinister",
+        "group": "Mimika",
+        "deep": false,
+        "level": 0,
+        "location": "Przednia część bródki.",
+        "anatomy": "Krótki parzysty mięsień w pobliżu linii pośrodkowej.",
+        "functionText": "Unosi i wysuwa dolną wargę oraz marszczy skórę bródki.",
+        "origin": "Dół siekaczowy żuchwy.",
+        "insertion": "Skóra bródki.",
+        "id": "twarz-left-mentalis",
+        "source": "left mentalis",
+        "meshes": [
+          {
+            "name": "Left mentalis",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień bródkowy",
+        "baseLatin": "Musculus mentalis",
+        "name": "Mięsień bródkowy prawy",
+        "latin": "Musculus mentalis dexter",
+        "group": "Mimika",
+        "deep": false,
+        "level": 0,
+        "location": "Przednia część bródki.",
+        "anatomy": "Krótki parzysty mięsień w pobliżu linii pośrodkowej.",
+        "functionText": "Unosi i wysuwa dolną wargę oraz marszczy skórę bródki.",
+        "origin": "Dół siekaczowy żuchwy.",
+        "insertion": "Skóra bródki.",
+        "id": "twarz-right-mentalis",
+        "source": "right mentalis",
+        "meshes": [
+          {
+            "name": "Right mentalis",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień nosowy",
+        "baseLatin": "Musculus nasalis",
+        "name": "Mięsień nosowy lewy",
+        "latin": "Musculus nasalis sinister",
+        "group": "Mimika",
+        "deep": false,
+        "level": 0,
+        "location": "Na grzbiecie i skrzydle nosa.",
+        "anatomy": "Część poprzeczna i część skrzydłowa.",
+        "functionText": "Część poprzeczna zwęża nozdrza, a skrzydłowa pomaga je rozszerzać.",
+        "origin": "Szczęka w okolicy nosa.",
+        "insertion": "Rozcięgno grzbietu oraz chrząstka i skóra skrzydła nosa.",
+        "id": "twarz-left-nasalis",
+        "source": "left nasalis",
+        "meshes": [
+          {
+            "name": "Left nasalis",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień nosowy",
+        "baseLatin": "Musculus nasalis",
+        "name": "Mięsień nosowy prawy",
+        "latin": "Musculus nasalis dexter",
+        "group": "Mimika",
+        "deep": false,
+        "level": 0,
+        "location": "Na grzbiecie i skrzydle nosa.",
+        "anatomy": "Część poprzeczna i część skrzydłowa.",
+        "functionText": "Część poprzeczna zwęża nozdrza, a skrzydłowa pomaga je rozszerzać.",
+        "origin": "Szczęka w okolicy nosa.",
+        "insertion": "Rozcięgno grzbietu oraz chrząstka i skóra skrzydła nosa.",
+        "id": "twarz-right-nasalis",
+        "source": "right nasalis",
+        "meshes": [
+          {
+            "name": "Right nasalis",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień marszczący brwi",
+        "baseLatin": "Musculus corrugator supercilii",
+        "name": "Mięsień marszczący brwi lewy",
+        "latin": "Musculus corrugator supercilii sinister",
+        "group": "Mimika",
+        "deep": true,
+        "level": 2,
+        "location": "Głęboko przy przyśrodkowym końcu brwi.",
+        "anatomy": "Mały mięsień położony pod mięśniem czołowym i okrężnym oka.",
+        "functionText": "Przesuwa brew przyśrodkowo i w dół, tworząc pionowe zmarszczki.",
+        "origin": "Przyśrodkowa część łuku brwiowego.",
+        "insertion": "Skóra środkowej części brwi.",
+        "id": "twarz-left-corrugator-supercilii",
+        "source": "left corrugator supercilii",
+        "meshes": [
+          {
+            "name": "Left corrugator supercilii",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień marszczący brwi",
+        "baseLatin": "Musculus corrugator supercilii",
+        "name": "Mięsień marszczący brwi prawy",
+        "latin": "Musculus corrugator supercilii dexter",
+        "group": "Mimika",
+        "deep": true,
+        "level": 2,
+        "location": "Głęboko przy przyśrodkowym końcu brwi.",
+        "anatomy": "Mały mięsień położony pod mięśniem czołowym i okrężnym oka.",
+        "functionText": "Przesuwa brew przyśrodkowo i w dół, tworząc pionowe zmarszczki.",
+        "origin": "Przyśrodkowa część łuku brwiowego.",
+        "insertion": "Skóra środkowej części brwi.",
+        "id": "twarz-right-corrugator-supercilii",
+        "source": "right corrugator supercilii",
+        "meshes": [
+          {
+            "name": "Right corrugator supercilii",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "",
+        "latinAliases": [],
+        "baseName": "Mięsień potyliczno-czołowy",
+        "baseLatin": "Musculus occipitofrontalis",
+        "name": "Mięsień potyliczno-czołowy",
+        "latin": "Musculus occipitofrontalis",
+        "group": "Mimika",
+        "deep": false,
+        "level": 0,
+        "location": "Powięź i skóra sklepienia czaszki.",
+        "anatomy": "Brzuśce czołowe i potyliczne łączy czepiec ścięgnisty.",
+        "functionText": "Brzusiec czołowy unosi brwi. Potyliczny cofa skórę głowy.",
+        "origin": "Okolica kresy karkowej najwyższej i czepiec ścięgnisty.",
+        "insertion": "Czepiec ścięgnisty oraz skóra brwi i nasady nosa.",
+        "id": "twarz-occipitofrontalis",
+        "source": "occipitofrontalis",
+        "meshes": [
+          {
+            "name": "Left frontalis",
+            "source": "Z-Anatomy"
+          },
+          {
+            "name": "Right frontalis",
+            "source": "Z-Anatomy"
+          },
+          {
+            "name": "Occipitalis muscle.l",
+            "source": "Z-Anatomy"
+          },
+          {
+            "name": "Occipitalis muscle.r",
+            "source": "Z-Anatomy"
+          },
+          {
+            "name": "Epicranial aponeurosis.l",
+            "source": "Z-Anatomy"
+          },
+          {
+            "name": "Epicranial aponeurosis.r",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień żwacz",
+        "baseLatin": "Musculus masseter",
+        "name": "Mięsień żwacz lewy",
+        "latin": "Musculus masseter sinister",
+        "group": "Żucie",
+        "deep": false,
+        "level": 0,
+        "location": "Boczna powierzchnia gałęzi żuchwy.",
+        "anatomy": "Część powierzchowna i głęboka.",
+        "functionText": "Unosi żuchwę i zamyka usta.",
+        "origin": "Łuk jarzmowy.",
+        "insertion": "Boczna powierzchnia gałęzi i kąta żuchwy.",
+        "id": "twarz-left-masseter",
+        "source": "left masseter",
+        "meshes": [
+          {
+            "name": "Left deep part of masseter",
+            "source": "Z-Anatomy"
+          },
+          {
+            "name": "Left superficial part of masseter",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień żwacz",
+        "baseLatin": "Musculus masseter",
+        "name": "Mięsień żwacz prawy",
+        "latin": "Musculus masseter dexter",
+        "group": "Żucie",
+        "deep": false,
+        "level": 0,
+        "location": "Boczna powierzchnia gałęzi żuchwy.",
+        "anatomy": "Część powierzchowna i głęboka.",
+        "functionText": "Unosi żuchwę i zamyka usta.",
+        "origin": "Łuk jarzmowy.",
+        "insertion": "Boczna powierzchnia gałęzi i kąta żuchwy.",
+        "id": "twarz-right-masseter",
+        "source": "right masseter",
+        "meshes": [
+          {
+            "name": "Right deep part of masseter",
+            "source": "Z-Anatomy"
+          },
+          {
+            "name": "Right superficial part of masseter",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień skroniowy",
+        "baseLatin": "Musculus temporalis",
+        "name": "Mięsień skroniowy lewy",
+        "latin": "Musculus temporalis sinister",
+        "group": "Żucie",
+        "deep": false,
+        "level": 0,
+        "location": "Dół skroniowy z boku czaszki.",
+        "anatomy": "Wachlarz włókien przechodzi w ścięgno pod łukiem jarzmowym.",
+        "functionText": "Unosi żuchwę. Włókna tylne ją cofają.",
+        "origin": "Dół skroniowy oraz powięź skroniowa.",
+        "insertion": "Wyrostek dziobiasty i przedni brzeg gałęzi żuchwy.",
+        "id": "twarz-left-temporalis",
+        "source": "left temporalis",
+        "meshes": [
+          {
+            "name": "Left temporalis",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień skroniowy",
+        "baseLatin": "Musculus temporalis",
+        "name": "Mięsień skroniowy prawy",
+        "latin": "Musculus temporalis dexter",
+        "group": "Żucie",
+        "deep": false,
+        "level": 0,
+        "location": "Dół skroniowy z boku czaszki.",
+        "anatomy": "Wachlarz włókien przechodzi w ścięgno pod łukiem jarzmowym.",
+        "functionText": "Unosi żuchwę. Włókna tylne ją cofają.",
+        "origin": "Dół skroniowy oraz powięź skroniowa.",
+        "insertion": "Wyrostek dziobiasty i przedni brzeg gałęzi żuchwy.",
+        "id": "twarz-right-temporalis",
+        "source": "right temporalis",
+        "meshes": [
+          {
+            "name": "Right temporalis",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień skrzydłowy przyśrodkowy",
+        "baseLatin": "Musculus pterygoideus medialis",
+        "name": "Mięsień skrzydłowy przyśrodkowy lewy",
+        "latin": "Musculus pterygoideus medialis sinister",
+        "group": "Żucie",
+        "deep": true,
+        "level": 2,
+        "location": "Przyśrodkowa strona gałęzi żuchwy.",
+        "anatomy": "Dwie głowy tworzą mięsień po przeciwnej stronie gałęzi niż żwacz.",
+        "functionText": "Unosi i wysuwa żuchwę oraz uczestniczy w ruchach bocznych.",
+        "origin": "Okolica dołu skrzydłowego i guza szczęki.",
+        "insertion": "Przyśrodkowa powierzchnia kąta żuchwy.",
+        "id": "twarz-left-medial-pterygoid",
+        "source": "left medial pterygoid",
+        "meshes": [
+          {
+            "name": "Left medial pterygoid",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień skrzydłowy przyśrodkowy",
+        "baseLatin": "Musculus pterygoideus medialis",
+        "name": "Mięsień skrzydłowy przyśrodkowy prawy",
+        "latin": "Musculus pterygoideus medialis dexter",
+        "group": "Żucie",
+        "deep": true,
+        "level": 2,
+        "location": "Przyśrodkowa strona gałęzi żuchwy.",
+        "anatomy": "Dwie głowy tworzą mięsień po przeciwnej stronie gałęzi niż żwacz.",
+        "functionText": "Unosi i wysuwa żuchwę oraz uczestniczy w ruchach bocznych.",
+        "origin": "Okolica dołu skrzydłowego i guza szczęki.",
+        "insertion": "Przyśrodkowa powierzchnia kąta żuchwy.",
+        "id": "twarz-right-medial-pterygoid",
+        "source": "right medial pterygoid",
+        "meshes": [
+          {
+            "name": "Right medial pterygoid",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień skrzydłowy boczny",
+        "baseLatin": "Musculus pterygoideus lateralis",
+        "name": "Mięsień skrzydłowy boczny lewy",
+        "latin": "Musculus pterygoideus lateralis sinister",
+        "group": "Żucie",
+        "deep": true,
+        "level": 2,
+        "location": "Dół podskroniowy.",
+        "anatomy": "Dwie głowy biegną prawie poziomo w kierunku stawu.",
+        "functionText": "Obustronnie wysuwa żuchwę, jednostronnie przesuwa ją w stronę przeciwną.",
+        "origin": "Skrzydło większe kości klinowej i blaszka boczna wyrostka skrzydłowatego.",
+        "insertion": "Dołek skrzydłowy szyjki żuchwy oraz krążek i torebka stawu.",
+        "id": "twarz-left-lateral-pterygoid",
+        "source": "left lateral pterygoid",
+        "meshes": [
+          {
+            "name": "Left inferior head of lateral pterygoid",
+            "source": "Z-Anatomy"
+          },
+          {
+            "name": "Left superior head of lateral pterygoid",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień skrzydłowy boczny",
+        "baseLatin": "Musculus pterygoideus lateralis",
+        "name": "Mięsień skrzydłowy boczny prawy",
+        "latin": "Musculus pterygoideus lateralis dexter",
+        "group": "Żucie",
+        "deep": true,
+        "level": 2,
+        "location": "Dół podskroniowy.",
+        "anatomy": "Dwie głowy biegną prawie poziomo w kierunku stawu.",
+        "functionText": "Obustronnie wysuwa żuchwę, jednostronnie przesuwa ją w stronę przeciwną.",
+        "origin": "Skrzydło większe kości klinowej i blaszka boczna wyrostka skrzydłowatego.",
+        "insertion": "Dołek skrzydłowy szyjki żuchwy oraz krążek i torebka stawu.",
+        "id": "twarz-right-lateral-pterygoid",
+        "source": "right lateral pterygoid",
+        "meshes": [
+          {
+            "name": "Right inferior head of lateral pterygoid",
+            "source": "Z-Anatomy"
+          },
+          {
+            "name": "Right superior head of lateral pterygoid",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień dźwigacz wargi górnej",
+        "baseLatin": "Musculus levator labii superioris",
+        "name": "Mięsień dźwigacz wargi górnej lewy",
+        "latin": "Musculus levator labii superioris sinister",
+        "group": "Mimika",
+        "deep": false,
+        "level": 0,
+        "location": "Pod dolnym brzegiem oczodołu.",
+        "anatomy": "Włókna biegną ku górnej wardze.",
+        "functionText": "Unosi górną wargę.",
+        "origin": "Brzeg podoczodołowy szczęki.",
+        "insertion": "Skóra górnej wargi.",
+        "id": "twarz-left-levator-labii-superioris",
+        "source": "left levator labii superioris",
+        "meshes": [
+          {
+            "name": "Left levator labii superioris",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień dźwigacz wargi górnej",
+        "baseLatin": "Musculus levator labii superioris",
+        "name": "Mięsień dźwigacz wargi górnej prawy",
+        "latin": "Musculus levator labii superioris dexter",
+        "group": "Mimika",
+        "deep": false,
+        "level": 0,
+        "location": "Pod dolnym brzegiem oczodołu.",
+        "anatomy": "Włókna biegną ku górnej wardze.",
+        "functionText": "Unosi górną wargę.",
+        "origin": "Brzeg podoczodołowy szczęki.",
+        "insertion": "Skóra górnej wargi.",
+        "id": "twarz-right-levator-labii-superioris",
+        "source": "right levator labii superioris",
+        "meshes": [
+          {
+            "name": "Right levator labii superioris",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień obniżacz wargi dolnej",
+        "baseLatin": "Musculus depressor labii inferioris",
+        "name": "Mięsień obniżacz wargi dolnej lewy",
+        "latin": "Musculus depressor labii inferioris sinister",
+        "group": "Mimika",
+        "deep": false,
+        "level": 0,
+        "location": "Z przodu żuchwy pod dolną wargą.",
+        "anatomy": "Włókna biegną ku górze i przyśrodkowo.",
+        "functionText": "Obniża i odchyla dolną wargę.",
+        "origin": "Kresa skośna żuchwy.",
+        "insertion": "Skóra dolnej wargi.",
+        "id": "twarz-left-depressor-labii-inferioris",
+        "source": "left depressor labii inferioris",
+        "meshes": [
+          {
+            "name": "Left depressor labii inferioris",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień obniżacz wargi dolnej",
+        "baseLatin": "Musculus depressor labii inferioris",
+        "name": "Mięsień obniżacz wargi dolnej prawy",
+        "latin": "Musculus depressor labii inferioris dexter",
+        "group": "Mimika",
+        "deep": false,
+        "level": 0,
+        "location": "Z przodu żuchwy pod dolną wargą.",
+        "anatomy": "Włókna biegną ku górze i przyśrodkowo.",
+        "functionText": "Obniża i odchyla dolną wargę.",
+        "origin": "Kresa skośna żuchwy.",
+        "insertion": "Skóra dolnej wargi.",
+        "id": "twarz-right-depressor-labii-inferioris",
+        "source": "right depressor labii inferioris",
+        "meshes": [
+          {
+            "name": "Right depressor labii inferioris",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień obniżacz kąta ust",
+        "baseLatin": "Musculus depressor anguli oris",
+        "name": "Mięsień obniżacz kąta ust lewy",
+        "latin": "Musculus depressor anguli oris sinister",
+        "group": "Mimika",
+        "deep": false,
+        "level": 0,
+        "location": "Dolno-boczna część twarzy.",
+        "anatomy": "Trójkątny mięsień zwężający się ku kątowi ust.",
+        "functionText": "Pociąga kąt ust ku dołowi.",
+        "origin": "Kresa skośna żuchwy.",
+        "insertion": "Kąt ust.",
+        "id": "twarz-left-depressor-anguli-oris",
+        "source": "left depressor anguli oris",
+        "meshes": [
+          {
+            "name": "Left depressor anguli oris",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień obniżacz kąta ust",
+        "baseLatin": "Musculus depressor anguli oris",
+        "name": "Mięsień obniżacz kąta ust prawy",
+        "latin": "Musculus depressor anguli oris dexter",
+        "group": "Mimika",
+        "deep": false,
+        "level": 0,
+        "location": "Dolno-boczna część twarzy.",
+        "anatomy": "Trójkątny mięsień zwężający się ku kątowi ust.",
+        "functionText": "Pociąga kąt ust ku dołowi.",
+        "origin": "Kresa skośna żuchwy.",
+        "insertion": "Kąt ust.",
+        "id": "twarz-right-depressor-anguli-oris",
+        "source": "right depressor anguli oris",
+        "meshes": [
+          {
+            "name": "Right depressor anguli oris",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień policzkowy",
+        "baseLatin": "Musculus buccinator",
+        "name": "Mięsień policzkowy lewy",
+        "latin": "Musculus buccinator sinister",
+        "group": "Mimika",
+        "deep": true,
+        "level": 2,
+        "location": "Głęboka warstwa policzka.",
+        "anatomy": "Płaski mięsień przebiegający od szczęki i żuchwy do kąta ust.",
+        "functionText": "Dociska policzek do zębów podczas żucia i dmuchania.",
+        "origin": "Wyrostki zębodołowe szczęki i żuchwy oraz szew skrzydłowo-żuchwowy.",
+        "insertion": "Kąt ust i mięsień okrężny ust.",
+        "id": "twarz-left-buccinator",
+        "source": "left buccinator",
+        "meshes": [
+          {
+            "name": "Bucinator.l",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień dźwigacz kąta ust",
+        "baseLatin": "Musculus levator anguli oris",
+        "name": "Mięsień dźwigacz kąta ust lewy",
+        "latin": "Musculus levator anguli oris sinister",
+        "group": "Mimika",
+        "deep": true,
+        "level": 2,
+        "location": "W głębszej warstwie przedniej części policzka.",
+        "anatomy": "Biegnie od dołu nadkłowego do kąta ust.",
+        "functionText": "Unosi kąt ust.",
+        "origin": "Dół nadkłowy szczęki.",
+        "insertion": "Kąt ust.",
+        "id": "twarz-left-levator-anguli-oris",
+        "source": "left levator anguli oris",
+        "meshes": [
+          {
+            "name": "Levator anguli oris.l",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [
+          "Musculus levator nasolabialis sinister"
+        ],
+        "baseName": "Mięsień dźwigacz wargi górnej i skrzydła nosa",
+        "baseLatin": "Musculus levator labii superioris alaeque nasi",
+        "name": "Mięsień dźwigacz wargi górnej i skrzydła nosa lewy",
+        "latin": "Musculus levator labii superioris alaeque nasi sinister",
+        "group": "Mimika",
+        "deep": false,
+        "level": 0,
+        "location": "Wzdłuż bocznej ściany nosa.",
+        "anatomy": "Włókna rozdzielają się ku skrzydłu nosa i wardze górnej.",
+        "functionText": "Unosi wargę górną i rozszerza nozdrze.",
+        "origin": "Wyrostek czołowy szczęki.",
+        "insertion": "Skrzydło nosa oraz warga górna.",
+        "id": "twarz-left-levator-labii-superioris-alaeque-nasi",
+        "source": "left levator labii superioris alaeque nasi",
+        "meshes": [
+          {
+            "name": "Levator nasolabialis.l",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień policzkowy",
+        "baseLatin": "Musculus buccinator",
+        "name": "Mięsień policzkowy prawy",
+        "latin": "Musculus buccinator dexter",
+        "group": "Mimika",
+        "deep": true,
+        "level": 2,
+        "location": "Głęboka warstwa policzka.",
+        "anatomy": "Płaski mięsień przebiegający od szczęki i żuchwy do kąta ust.",
+        "functionText": "Dociska policzek do zębów podczas żucia i dmuchania.",
+        "origin": "Wyrostki zębodołowe szczęki i żuchwy oraz szew skrzydłowo-żuchwowy.",
+        "insertion": "Kąt ust i mięsień okrężny ust.",
+        "id": "twarz-right-buccinator",
+        "source": "right buccinator",
+        "meshes": [
+          {
+            "name": "Bucinator.r",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [],
+        "baseName": "Mięsień dźwigacz kąta ust",
+        "baseLatin": "Musculus levator anguli oris",
+        "name": "Mięsień dźwigacz kąta ust prawy",
+        "latin": "Musculus levator anguli oris dexter",
+        "group": "Mimika",
+        "deep": true,
+        "level": 2,
+        "location": "W głębszej warstwie przedniej części policzka.",
+        "anatomy": "Biegnie od dołu nadkłowego do kąta ust.",
+        "functionText": "Unosi kąt ust.",
+        "origin": "Dół nadkłowy szczęki.",
+        "insertion": "Kąt ust.",
+        "id": "twarz-right-levator-anguli-oris",
+        "source": "right levator anguli oris",
+        "meshes": [
+          {
+            "name": "Levator anguli oris.r",
+            "source": "Z-Anatomy"
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "latinAliases": [
+          "Musculus levator nasolabialis dexter"
+        ],
+        "baseName": "Mięsień dźwigacz wargi górnej i skrzydła nosa",
+        "baseLatin": "Musculus levator labii superioris alaeque nasi",
+        "name": "Mięsień dźwigacz wargi górnej i skrzydła nosa prawy",
+        "latin": "Musculus levator labii superioris alaeque nasi dexter",
+        "group": "Mimika",
+        "deep": false,
+        "level": 0,
+        "location": "Wzdłuż bocznej ściany nosa.",
+        "anatomy": "Włókna rozdzielają się ku skrzydłu nosa i wardze górnej.",
+        "functionText": "Unosi wargę górną i rozszerza nozdrze.",
+        "origin": "Wyrostek czołowy szczęki.",
+        "insertion": "Skrzydło nosa oraz warga górna.",
+        "id": "twarz-right-levator-labii-superioris-alaeque-nasi",
+        "source": "right levator labii superioris alaeque nasi",
+        "meshes": [
+          {
+            "name": "Levator nasolabialis.r",
+            "source": "Z-Anatomy"
+          }
+        ]
+      }
+    ],
+    "missing": [],
+    "skin": true
+  },
+  "szkieletowe": {
+    "files": {
+      "Mięśnie ramienia · model anatomiczny": "models/ramie.glb"
+    },
+    "items": [
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień dwugłowy ramienia",
+        "baseLatin": "Musculus biceps brachii",
+        "name": "Mięsień dwugłowy ramienia lewy",
+        "latin": "Musculus biceps brachii sinister",
+        "group": "Mięśnie ramienia · model anatomiczny",
+        "deep": false,
+        "level": 0,
+        "location": "Powierzchownie z przodu ramienia.",
+        "anatomy": "Głowa długa i krótka tworzą wspólny brzusiec.",
+        "functionText": "Odwraca przedramię i zgina staw łokciowy.",
+        "origin": "Guzek nadpanewkowy i wyrostek kruczy łopatki.",
+        "insertion": "Guzowatość kości promieniowej i rozcięgno mięśnia dwugłowego.",
+        "id": "szkieletowe-left-biceps-brachii",
+        "source": "left biceps brachii",
+        "meshes": [
+          {
+            "name": "Long head of left biceps brachii",
+            "fma": "FMA37687",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Short head of left biceps brachii",
+            "fma": "FMA37685",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień trójgłowy ramienia",
+        "baseLatin": "Musculus triceps brachii",
+        "name": "Mięsień trójgłowy ramienia lewy",
+        "latin": "Musculus triceps brachii sinister",
+        "group": "Mięśnie ramienia · model anatomiczny",
+        "deep": false,
+        "level": 0,
+        "location": "Tylna strona ramienia.",
+        "anatomy": "Głowy długa, boczna i przyśrodkowa.",
+        "functionText": "Prostuje staw łokciowy.",
+        "origin": "Guzek podpanewkowy oraz tylna powierzchnia kości ramiennej po obu stronach bruzdy nerwu promieniowego.",
+        "insertion": "Wyrostek łokciowy kości łokciowej.",
+        "id": "szkieletowe-left-triceps-brachii",
+        "source": "left triceps brachii",
+        "meshes": [
+          {
+            "name": "Lateral head of left triceps brachii",
+            "fma": "FMA37698",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Long head of left triceps brachii",
+            "fma": "FMA37700",
+            "source": "BodyParts3D"
+          },
+          {
+            "name": "Medial head of left triceps brachii",
+            "fma": "FMA37696",
+            "source": "BodyParts3D"
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "latinAliases": [],
+        "baseName": "Mięsień ramienny",
+        "baseLatin": "Musculus brachialis",
+        "name": "Mięsień ramienny lewy",
+        "latin": "Musculus brachialis sinister",
+        "group": "Mięśnie ramienia · model anatomiczny",
+        "deep": true,
+        "level": 2,
+        "location": "Głęboko z przodu ramienia.",
+        "anatomy": "Brzusiec leży pod mięśniem dwugłowym.",
+        "functionText": "Zgina staw łokciowy także przy nawróconym przedramieniu.",
+        "origin": "Przednia część dalszej połowy kości ramiennej.",
+        "insertion": "Guzowatość i wyrostek dziobiasty kości łokciowej.",
+        "id": "szkieletowe-left-brachialis",
+        "source": "left brachialis",
+        "meshes": [
+          {
+            "name": "Left brachialis",
+            "fma": "FMA37669",
+            "source": "BodyParts3D"
+          }
+        ]
+      }
+    ]
+  },
+  "polaczenia": {
+    "files": {
+      "Staw kolanowy · model anatomiczny": "models/kolano.glb"
+    },
+    "items": [
+      {
+        "id": "femur",
+        "source": "Femur.l",
+        "name": "Kość udowa",
+        "latin": "Femur",
+        "location": "Powyżej szpary stawu kolanowego.",
+        "anatomy": "Końcowa część jest zakończona kłykciami. Z przodu łączy się z rzepką.",
+        "functionText": "Przenosi obciążenia między biodrem a kolanem.",
+        "color": "#d9cbb3",
+        "level": 0,
+        "group": "Staw kolanowy · model anatomiczny"
+      },
+      {
+        "id": "tibia",
+        "source": "Tibia.l",
+        "name": "Kość piszczelowa",
+        "latin": "Tibia",
+        "location": "Poniżej szpary stawu kolanowego, przyśrodkowo względem strzałki.",
+        "anatomy": "Górny koniec zawiera kłykcie i wyniosłość międzykłykciową.",
+        "functionText": "Przenosi ciężar ciała z uda na stopę.",
+        "color": "#d9cbb3",
+        "level": 0,
+        "group": "Staw kolanowy · model anatomiczny"
+      },
+      {
+        "id": "fibula",
+        "source": "Fibula.l",
+        "name": "Kość strzałkowa",
+        "latin": "Fibula",
+        "location": "Bocznie od kości piszczelowej.",
+        "anatomy": "Jej głowa styka się z piszczelą w stawie piszczelowo-strzałkowym bliższym.",
+        "functionText": "Stanowi miejsce przyczepu mięśni i więzadeł.",
+        "color": "#d9cbb3",
+        "level": 0,
+        "group": "Staw kolanowy · model anatomiczny"
+      },
+      {
+        "id": "patella",
+        "source": "Patella.l",
+        "name": "Rzepka",
+        "latin": "Patella",
+        "location": "Przed dolnym końcem kości udowej.",
+        "anatomy": "Trzeszczka połączona ze ścięgnem mięśnia czworogłowego i więzadłem rzepki.",
+        "functionText": "Zwiększa ramię dźwigni mechanizmu prostowania kolana.",
+        "color": "#d9cbb3",
+        "level": 0,
+        "group": "Staw kolanowy · model anatomiczny"
+      },
+      {
+        "id": "acl",
+        "source": "Anterior cruciate ligament.l",
+        "name": "Więzadło krzyżowe przednie",
+        "latin": "Ligamentum cruciatum anterius",
+        "location": "Wewnątrz torebki, poza jamą maziową.",
+        "anatomy": "Biegnie od przedniego pola międzykłykciowego piszczeli ku kłykciowi bocznemu kości udowej.",
+        "functionText": "Hamuje przesuwanie piszczeli ku przodowi względem kości udowej.",
+        "color": "#d9a062",
+        "level": 2,
+        "group": "Staw kolanowy · model anatomiczny"
+      },
+      {
+        "id": "pcl",
+        "source": "Posterior cruciate ligament.l",
+        "name": "Więzadło krzyżowe tylne",
+        "latin": "Ligamentum cruciatum posterius",
+        "location": "Wewnątrz torebki, za więzadłem krzyżowym przednim.",
+        "anatomy": "Biegnie od tylnego pola międzykłykciowego piszczeli do kłykcia przyśrodkowego kości udowej.",
+        "functionText": "Hamuje przesuwanie piszczeli ku tyłowi względem kości udowej.",
+        "color": "#e3bd79",
+        "level": 2,
+        "group": "Staw kolanowy · model anatomiczny"
+      },
+      {
+        "id": "knee-capsule",
+        "source": "Articular capsule of knee joint.l",
+        "name": "Torebka stawu kolanowego",
+        "latin": "Capsula articularis genus",
+        "location": "Otacza staw kolanowy.",
+        "anatomy": "Błona włóknista jest wzmocniona przez otaczające struktury. Od środka wyściela ją błona maziowa.",
+        "functionText": "Ogranicza przestrzeń stawu i wspiera jego stabilność.",
+        "color": "#bca2de",
+        "level": 1,
+        "alpha": 0.28,
+        "group": "Staw kolanowy · model anatomiczny"
+      }
+    ]
+  }
+}
