@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import { ArrowDown, BarChart3, Box, ChevronDown, ChevronRight, ClipboardList, LibraryBig, Moon, Sun, X } from 'lucide-react'
 import { Exam, Home, Specimen, Statistics } from './components/Pages.jsx'
+import InstallGuide, { InstallLink } from './components/InstallGuide.jsx'
 import Learning from './components/Learning.jsx'
 import { categories, modules } from './data/modules.js'
 import { readProgress, saveProgress } from './data/progress.js'
@@ -52,11 +53,12 @@ function AtlasLinks({ route }) {
 
 function AtlasMenu({ route }) {
   return <div id="atlas-menu" className="atlas-menu" popover="auto"
-    onClick={event => { if (event.target.closest('a,button')) event.currentTarget.hidePopover() }}>
+    onClick={event => { if (event.currentTarget.matches(':popover-open') && event.target.closest('a,button')) event.currentTarget.hidePopover() }}>
     <div className="menu-heading"><strong>Moduły nauki</strong>
       <button type="button" className="icon-button bare" aria-label="Zamknij menu"><X size={18} /></button>
     </div>
     <AtlasLinks route={route} />
+    <InstallLink />
     {route === 'start'
       ? <button className="menu-all" type="button" onClick={scrollToModules}>Zobacz wszystkie moduły <ArrowDown size={15} /></button>
       : <a className="menu-all" href="#start">Strona główna <ChevronRight size={15} /></a>}
@@ -101,6 +103,7 @@ export default function App() {
   const module = modules.find((item) => item.id === route)
 
   return <div className={home ? 'app app-home' : 'app'}>
+    <InstallGuide />
     <AtlasMenu route={route} />
     <header className={home ? 'landing-header' : 'mobile-header'} id={home ? 'start' : undefined}>
       <Brand />
@@ -110,6 +113,7 @@ export default function App() {
         <a href="#statystyki"><BarChart3 size={17} />Statystyki</a>
       </nav>}
       <div className="header-tools">
+        {home && <InstallLink />}
         {themeToggle}
         <button className="mobile-index" type="button" popoverTarget="atlas-menu" aria-label="Wybierz moduł">
           <LibraryBig size={20} /><ChevronDown size={13} />
@@ -122,6 +126,7 @@ export default function App() {
         {main.map(([id, label, Icon]) => <a key={id} aria-current={route === id ? 'page' : undefined} href={'#' + id}><Icon size={18} />{label}</a>)}
       </nav>
       <AtlasLinks route={route} />
+      <InstallLink />
       <div className="sidebar-bottom">
         <span>Motyw</span>{themeToggle}
       </div>

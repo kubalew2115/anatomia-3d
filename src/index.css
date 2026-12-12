@@ -581,3 +581,34 @@ button.chart-row:hover { color: var(--brand); }
   .brand strong { font-size: 16px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 0s !important; } }
+/* Mobile installation guide */
+body:has(#install-guide[open]) { overflow: hidden; }
+#install-guide {
+  padding: 0; width: min(430px, calc(100% - 24px)); max-width: none;
+  max-height: calc(100dvh - 34px - env(safe-area-inset-bottom) - env(safe-area-inset-top));
+  margin: auto auto calc(12px + env(safe-area-inset-bottom)); overscroll-behavior: contain;
+  color: var(--text); background: var(--panel); border: 1px solid var(--border);
+  border-radius: 26px; box-shadow: 0 16px 60px #25091433;
+}
+#install-guide::backdrop { background: #210e1b77; backdrop-filter: blur(4px); }
+#install-guide form { padding: 23px; position: relative; }
+.guide-close { position: absolute; top: 13px; right: 12px; min-height: 44px; min-width: 44px; }
+.guide-brand { display: flex; align-items: center; gap: 11px; font-size: 13px; font-weight: 700; color: var(--brand); }
+.guide-brand img { border-radius: 12px; }
+#install-guide h2 { margin: 18px 0 10px; font-size: 29px; }
+#install-guide em { display: block; font: italic 400 clamp(29px, 8.6vw, 37px)/1.08 "Instrument Serif",serif; color: var(--hero-ink); }
+#install-guide p, #install-guide li { font-size: 14px; color: var(--muted); line-height: 1.48; }
+#install-guide b { color: var(--text); }
+#install-guide ol { display: grid; gap: 16px; padding: 0; margin: 22px 0; list-style: none; }
+#install-guide li { display: flex; gap: 13px; align-items: center; }
+#install-guide li span { display: grid; place-items: center; width: 40px; height: 40px; flex: none; background: var(--brand-bg); color: var(--brand); border-radius: 13px; }
+#install-guide li:last-child span { color: var(--green); background: var(--library-bg); }
+#install-guide details { margin-bottom: 15px; }
+#install-guide summary { cursor: pointer; color: var(--brand); font-size: 13px; padding-block: 6px; font-weight: 650; }
+#install-guide .primary { width: 100%; min-height: 46px; }
+.guide-link { display: flex; align-items: center; gap: 8px; padding: 12px 8px; border: 0; color: var(--brand); background: transparent; font-size: 13px; font-weight: 650; }
+.atlas-menu .guide-link { margin-top: 6px; width: 100%; }
+.guide-link svg:last-child { margin-left: auto; }
+.header-tools .guide-link { font-size: 0; gap: 0; }
+.header-tools .guide-link svg:last-child { display: none; }
+@media (max-width: 760px) { .header-tools .guide-link { display: none; } }
