@@ -63,7 +63,9 @@ function ModelQuestion({ question, active, wrong, completed = emptySet, bridge, 
   const target = entry.items.find((item) => item.id === question.target)
   const [surfaceOverride, setSurface] = useState(null)
   const surface = surfaceOverride ?? !target?.deep
-  const [context, setContext] = useState(false)
+  const [contextOverride, setContext] = useState(null)
+  const joint = question.module === 'polaczenia' && !!target?.source
+  const context = contextOverride ?? (joint || !!target && ['Budowa mięśnia', 'Antagoniści', 'Więzozrost', 'Chrząstkozrost', 'Szew czaszki', 'Szwy sklepienia czaszki'].includes(target.group))
   const [opacity, setOpacity] = useState(1)
 
   const group = target?.group ?? entry.items[0]?.group
@@ -72,13 +74,15 @@ function ModelQuestion({ question, active, wrong, completed = emptySet, bridge, 
   const specialSkull = ['ethmoid', 'sphenoid', 'palatine', 'vomer', 'concha', 'lacrimal'].some((name) => target?.source?.includes(name))
   const showNode = useCallback((data) => {
     if (data.context) return context && data.context !== 'skin' && data.context !== 'skeleton' && (!data.deep || !surface)
+    // A transparent capsule still intercepts rays aimed at the structures within.
+    if (joint && data.alpha < 1 && data.structureId !== target.id && !target.name.startsWith('Torebka')) return false
     if (challengeIds && !context && !challengeIds.has(data.structureId)) return false
     if (!challengeIds && !context && question.module === 'czaszka' && requireTarget && specialSkull) {
       const structure = entry.items.find((item) => item.id === data.structureId)
       if (structure?.level === 0 && structure.id !== target.id) return false
     }
     return surface || data.deep || !target?.deep || data.structureId === target.id
-  }, [challengeIds, context, entry.items, question.module, requireTarget, specialSkull, surface, target])
+  }, [challengeIds, context, joint, entry.items, question.module, requireTarget, specialSkull, surface, target])
   const layers = <div className="layer-fields">
     <strong>Warstwy modelu</strong>
     {file && <label><input type="checkbox" checked={context} onChange={(event) => setContext(event.target.checked)} /> Pozostałe struktury</label>}
@@ -86,8 +90,8 @@ function ModelQuestion({ question, active, wrong, completed = emptySet, bridge, 
     <label className="slider-label"><span>Przezroczystość</span><input type="range" min="0.15" max="1" step=".05" value={opacity} onChange={(event) => setOpacity(Number(event.target.value))} /></label>
   </div>
   return <div className={style}><Viewer key={file ?? question.module} module={question.module} file={file} group={group} state={{ active, wrong, completed, visible: always, opacity }}
-    showNode={showNode} title="Model do zadania" bridge={bridge} dragBridge={dragBridge} onPick={onPick} tools={layers}
-    onReset={() => { setSurface(null); setContext(false); setOpacity(1) }} /></div>
+    isolate={!!entry.files} showNode={showNode} title="Model do zadania" bridge={bridge} dragBridge={dragBridge} onPick={onPick} tools={layers}
+    onReset={() => { setSurface(null); setContext(null); setOpacity(1) }} /></div>
 }
 
 function ProgressStrip({ current, total, errors, timeLeft }) {

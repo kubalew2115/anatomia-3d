@@ -21,7 +21,25 @@ objects = [
     "Femur.l", "Tibia.l", "Fibula.l", "Patella.l",
     "Anterior cruciate ligament.l", "Posterior cruciate ligament.l", "Articular capsule of knee joint.l",
 ]
-if "--" in sys.argv:
+atlas = "--atlas" in sys.argv
+examples = "--examples" in sys.argv
+if examples:
+    skin_path = None
+    objects = json.load(open(sys.argv[sys.argv.index("--examples") + 1], encoding="utf8"))
+elif atlas:
+    skin_path = None
+    pattern = re.compile(
+        r"ligament|articular (capsule|disc)|labrum|meniscus|pubic symphysis|sacrococcygeal symphysis|"
+        r"costal cartilage|interosseous membrane|^diaphragm$|^platysma|digastric|^mylohyoid|^geniohyoid|"
+        r"^stylohyoid|^longus (capitis|colli)|intercostal muscles|^transversus thoracis|^pyramidalis muscle|"
+        r"coccygeus muscle|puborectal|^extensor digitorum brevis|^lumbrical muscles of hand|interossei muscles|"
+        r"^infrapatellar fat|patellar retinaculum|^sacrum$|^mandible$|^calcaneus|^femur|^tibia\.|^humerus\.|"
+        r" bone($|\.[lr]$)|^vertebra |^intervertebral disc |^atlas |^axis |^coccyx$|^vomer$|^maxilla\.|"
+        r"^scapula\.|^ulna\.|^radius\.|^clavicle\.|^fibula\.|^patella\.|^talus\.| rib\.|sternum$|"
+        r"^xiphoid process$|phalanx of|^incus\.|^malleus\.|^stapes\.", re.I)
+    objects = [o.name for o in bpy.data.objects if o.type == 'MESH' and pattern.search(o.name)
+               and ('.' not in o.name or o.name.endswith(('.l', '.r')))]
+elif "--" in sys.argv:
     skin_path = sys.argv[sys.argv.index("--") + 1]
 else:
     skin_path = None
@@ -39,7 +57,7 @@ def export_mesh(obj, key, is_skin=False):
     bm = bmesh.new()
     bm.from_mesh(obj.data)
     bmesh.ops.transform(bm, matrix=obj.matrix_world, verts=list(bm.verts))
-    if key in knee:
+    if not (atlas or examples) and key in knee:
         cut_above(bm, patella_z + .081, 1)
         cut_above(bm, patella_z - .091, -1)
     if is_skin:
@@ -57,11 +75,15 @@ def export_mesh(obj, key, is_skin=False):
     if not faces:
         raise RuntimeError(f"Empty mesh {key}")
     out[key] = {"positions": position, "normals": normals, "faces": faces}
+    if examples:
+        out[key]['tissue'] = [obj.material_slots[f.material_index].name for f in bm.faces]
+    if atlas and key.startswith('Hip bone.'):
+        out[key]['materials'] = [f.material_index for f in bm.faces]
     bm.free()
 
 for name in objects:
     obj = bpy.data.objects.get(name)
-    if obj is not None:
+    if obj is not None and (not atlas or len(obj.data.polygons)):
         export_mesh(obj, name)
 
 if skin_path:
@@ -80,5 +102,6 @@ if skin_path:
     obj = bpy.data.objects.new("Skin FMA7163", mesh)
     export_mesh(obj, "Skin FMA7163", True)
 
-with open("scripts/z-geometry.json", "w", encoding="utf8") as f:
+destination = sys.argv[-1] if atlas or examples else "scripts/z-geometry.json"
+with open(destination, "w", encoding="utf8") as f:
     json.dump(out, f, ensure_ascii=False, separators=(",", ":"))

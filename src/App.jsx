@@ -1,12 +1,12 @@
 import { useCallback, useEffect, useState } from 'react'
-import { BarChart3, Box, ChevronRight, ClipboardList, Home as HomeIcon, Moon, Sun } from 'lucide-react'
-import { AnatomyIcon, Exam, Home, Statistics } from './components/Pages.jsx'
+import { ArrowDown, BarChart3, Box, ChevronDown, ChevronRight, ClipboardList, LibraryBig, Moon, Sun, X } from 'lucide-react'
+import { Exam, Home, Specimen, Statistics } from './components/Pages.jsx'
 import Learning from './components/Learning.jsx'
-import { modules } from './data/modules.js'
+import { categories, modules } from './data/modules.js'
 import { readProgress, saveProgress } from './data/progress.js'
 
 const main = [
-  ['start', 'Moduły nauki', HomeIcon, 'Moduły'],
+  ['start', 'Moduły nauki', LibraryBig, 'Moduły'],
   ['egzamin', 'Egzamin', ClipboardList, 'Egzamin'],
   ['statystyki', 'Statystyki', BarChart3, 'Statystyki'],
 ]
@@ -27,6 +27,40 @@ function ThemeToggle({ dark, toggle }) {
     aria-label="Ciemny motyw" title={dark ? 'Włącz jasny motyw' : 'Włącz ciemny motyw'} onClick={toggle}>
     <span className="theme-track" aria-hidden="true"><Sun size={15} /><Moon size={14} /></span>
   </button>
+}
+
+function Brand() {
+  return <a className="brand" href="#start">
+    <span className="brand-icon"><Box size={21} strokeWidth={1.7} /></span>
+    <strong>Anatomia <b>3D</b></strong>
+  </a>
+}
+
+function AtlasLinks({ route }) {
+  return <nav className="atlas-links" aria-label="Moduły anatomii">
+    {categories.map(({ title, items }) => <div key={title}>
+      <h2 className="category-title">{title}</h2>
+      {items.map(item => <a key={item.id} href={'#' + item.id}
+        className={'accent-' + item.color} aria-current={route === item.id ? 'page' : undefined}>
+        <Specimen id={item.id} />
+        {item.title}
+        <ChevronRight size={14} />
+      </a>)}
+    </div>)}
+  </nav>
+}
+
+function AtlasMenu({ route }) {
+  return <div id="atlas-menu" className="atlas-menu" popover="auto"
+    onClick={event => { if (event.target.closest('a,button')) event.currentTarget.hidePopover() }}>
+    <div className="menu-heading"><strong>Moduły nauki</strong>
+      <button type="button" className="icon-button bare" aria-label="Zamknij menu"><X size={18} /></button>
+    </div>
+    <AtlasLinks route={route} />
+    {route === 'start'
+      ? <button className="menu-all" type="button" onClick={scrollToModules}>Zobacz wszystkie moduły <ArrowDown size={15} /></button>
+      : <a className="menu-all" href="#start">Strona główna <ChevronRight size={15} /></a>}
+  </div>
 }
 
 export default function App() {
@@ -67,38 +101,39 @@ export default function App() {
   const module = modules.find((item) => item.id === route)
 
   return <div className={home ? 'app app-home' : 'app'}>
-    {home && <header className="landing-header" id="start">
-      <a className="brand" href="#start"><span className="brand-icon"><Box size={21} /></span><strong>Anatomia <b>3D</b></strong></a>
-      <nav className="landing-nav" aria-label="Nawigacja główna">
-        <button type="button" onClick={scrollToModules}>Moduły</button>
-        <a href="#egzamin">Egzamin</a>
-        <a href="#statystyki">Statystyki</a>
-      </nav>
-      {themeToggle}
-    </header>}
+    <AtlasMenu route={route} />
+    <header className={home ? 'landing-header' : 'mobile-header'} id={home ? 'start' : undefined}>
+      <Brand />
+      {home && <nav className="landing-nav" aria-label="Nawigacja główna">
+        <button type="button" popoverTarget="atlas-menu"><LibraryBig size={17} />Moduły<ChevronDown size={14} /></button>
+        <a href="#egzamin"><ClipboardList size={17} />Egzamin</a>
+        <a href="#statystyki"><BarChart3 size={17} />Statystyki</a>
+      </nav>}
+      <div className="header-tools">
+        {themeToggle}
+        <button className="mobile-index" type="button" popoverTarget="atlas-menu" aria-label="Wybierz moduł">
+          <LibraryBig size={20} /><ChevronDown size={13} />
+        </button>
+      </div>
+    </header>
     {!home && <aside className="sidebar">
-      <a className="brand" href="#start"><span className="brand-icon"><Box size={22} strokeWidth={1.8} /></span><div><strong>Anatomia <b>3D</b></strong><small>Atlas interaktywny</small></div></a>
+      <Brand />
       <nav className="sidebar-nav" aria-label="Nawigacja główna">
-        {main.map(([id, label, Icon]) => <a className={(route === id || module && id === 'start') ? 'active' : ''} key={id} aria-current={route === id ? 'page' : undefined} href={'#' + id}><Icon size={18} />{label}</a>)}
+        {main.map(([id, label, Icon]) => <a key={id} aria-current={route === id ? 'page' : undefined} href={'#' + id}><Icon size={18} />{label}</a>)}
       </nav>
-      <div className="sidebar-divider" />
-      <nav className="sidebar-modules" aria-label="Moduły anatomii">
-        <span className="nav-label">ATLAS</span>
-        {modules.map((item) => <a className={'accent-' + item.color + (item.id === route ? ' active' : '')} key={item.id} aria-current={item.id === route ? 'page' : undefined} href={'#' + item.id}><AnatomyIcon type={item.icon} size={17} />{item.title}<ChevronRight size={13} /></a>)}
-      </nav>
+      <AtlasLinks route={route} />
       <div className="sidebar-bottom">
         <span>Motyw</span>{themeToggle}
       </div>
     </aside>}
     <main className="main">
-      {!home && <header className="mobile-header"><a className="brand" href="#start"><span className="brand-icon"><Box size={21} /></span><strong>Anatomia <b>3D</b></strong></a>{themeToggle}</header>}
       {route === 'start' && <Home {...{ progress, navigate }} />}
       {route === 'egzamin' && <Exam onComplete={complete} />}
       {route === 'statystyki' && <Statistics {...{ progress, navigate }} />}
       {module && <Learning key={module.id} module={module} back={() => navigate('start')} onComplete={complete} onInspect={inspect} onStudy={study} />}
     </main>
     <nav className="mobile-nav" aria-label="Nawigacja mobilna">
-      {main.map(([id, , Icon, label]) => <a key={id} className={route === id || module && id === 'start' ? 'active' : ''} href={'#' + id}
+      {main.map(([id, , Icon, label]) => <a key={id} aria-current={route === id ? 'page' : undefined} className={route === id || module && id === 'start' ? 'active' : ''} href={'#' + id}
         onClick={home && id === 'start' ? (event) => { event.preventDefault(); scrollToModules() } : undefined}><Icon size={20} /><span>{label}</span></a>)}
     </nav>
   </div>

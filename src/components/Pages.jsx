@@ -1,13 +1,17 @@
 import { useMemo, useState } from 'react'
 import { ArrowRight, BookOpen, Check, ChevronRight, ClipboardList, Clock3, Layers3, Target, Trophy } from 'lucide-react'
-import { modules, levels } from '../data/modules.js'
+import { categories, modules, levels } from '../data/modules.js'
 import { catalog } from '../data/catalog.js'
 import { duration, learned, percent } from '../data/progress.js'
 import { questionPool, sampleExam } from '../data/quiz.js'
 import { assetUrl } from '../asset-url.js'
 import { QuestionSession } from './Sessions.jsx'
 
-const icons = { skull: 'skull', spine: 'spine', joint: 'joint', fiber: 'fiber', body: 'body', face: 'face' }
+export function Specimen({ id }) {
+  return <span className={'module-art art-' + id} aria-hidden="true">
+    <img src={assetUrl('models/' + id + '.webp')} alt="" />
+  </span>
+}
 
 export function AnatomyIcon({ type, size = 27 }) {
   const shapes = {
@@ -48,20 +52,23 @@ export function Home({ progress, navigate }) {
       </div>
     </section>
     <section className="home-library" id="moduly" aria-labelledby="module-title">
-      <div className="section-heading"><div><h2 id="module-title">Moduły nauki</h2><p>Wybierz obszar, który chcesz poznać.</p></div><span>{mastery} / 6 ukończonych</span></div>
-      <div className="module-grid">
-        {modules.map((module) => {
-          const value = learned(progress, module.id, catalog[module.id].items)
-          return <button className={'module-card accent-' + module.color} key={module.id} onClick={() => navigate(module.id)}>
-            <div className="module-card-top">
-              <span className="module-icon"><AnatomyIcon type={icons[module.icon]} /></span>
-              <span className="module-arrow"><ArrowRight size={17} /></span>
-            </div>
-            <h3>{module.title}</h3><p>{module.description}</p>
-            <div className="card-progress"><progress value={value} max="100" aria-label={'Postęp · ' + module.title} /><span>{value}%</span></div>
-          </button>
-        })}
-      </div>
+      <div className="section-heading"><div><h2 id="module-title">Moduły nauki</h2><p>Wybierz obszar, który chcesz poznać.</p></div><span>{mastery} / {modules.length} ukończonych</span></div>
+      {categories.map(({ title, items }) => <section className="module-shelf" key={title}>
+        <h3 className="category-title">{title}</h3>
+        <div className="module-grid">
+          {items.map(item => {
+            const value = learned(progress, item.id, catalog[item.id].items)
+            return <button className={'module-card accent-' + item.color} key={item.id} onClick={() => navigate(item.id)}>
+              <div className="module-card-top">
+                <Specimen id={item.id} />
+                <span className="module-arrow"><ArrowRight size={17} /></span>
+              </div>
+              <h4>{item.title}</h4><p>{item.description}</p>
+              <div className="card-progress"><progress value={value} max="100" aria-label={'Postęp · ' + item.title} /><span>{value}%</span></div>
+            </button>
+          })}
+        </div>
+      </section>)}
       {attempts > 0 && <button className="history-link" onClick={() => navigate('statystyki')}>Historia quizów ({attempts}) <ChevronRight size={16} /></button>}
     </section>
     <footer className="home-footer"><span>Anatomia 3D</span><a href={assetUrl('models/ATTRIBUTION.md')} target="_blank" rel="noreferrer">Źródła i licencje</a></footer>
@@ -83,7 +90,10 @@ export function Exam({ onComplete }) {
   const [minutes, setMinutes] = useState(0)
   const [run, setRun] = useState(null)
   const [key, setKey] = useState(0)
-  const pool = useMemo(() => selected.flatMap((module) => types.flatMap((type) => questionPool(module, type, level, catalog[module].items))), [selected, types, level])
+  const pool = useMemo(() => selected.flatMap((module) => {
+    const items = catalog[module].items.filter(item => !catalog[module].include?.some(id => selected.includes(id) && catalog[id].items.includes(item)))
+    return types.flatMap((type) => questionPool(module, type, level, items))
+  }), [selected, types, level])
   const toggle = (values, setter, value) => setter(values.includes(value) ? values.filter((item) => item !== value) : [...values, value])
   const start = (questions, limit) => { setRun({ questions, limit }); setKey(key + 1) }
   const requested = Math.min(count || 1, pool.length)

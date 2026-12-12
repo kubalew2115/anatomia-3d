@@ -20,13 +20,32 @@ export function knownName(target, answer, level) {
   return Boolean(answer.trim() && [...terms, ...shortLatin].some((value) => value && searchKey(value) === searchKey(answer)))
 }
 
-export function questionPool(module, type, level, items) {
+export function questionPool(module, type, level, items, region) {
   const eligible = eligibleStructures(items, level)
   if (type === 'theory') return theory.filter((q) => q.module === module && q.level <= level).map((q) => ({
     ...q, level, choices: q.pairs ? shuffle(q.pairs.map((pair, index) => ({ label: pair[1], value: String(index) }))) : undefined,
   }))
-  return eligible.map((item) => {
-    const distractors = [...new Map(shuffle(eligible.filter((other) => other.id !== item.id && structureLabel(other, level) !== structureLabel(item, level) && (!item.baseName || other.baseName !== item.baseName))).map((other) => [structureLabel(other, level), other])).values()].slice(0, 3)
+  const groups = new Map()
+  for (const item of eligible) {
+    if (!groups.has(item.group)) groups.set(item.group, [])
+    groups.get(item.group).push(item)
+  }
+  const targets = region ? groups.get(region) ?? [] : eligible
+  return targets.map((item) => {
+    const alternatives = new Map()
+    const collect = (pool) => {
+      for (const other of shuffle(pool)) {
+        const label = structureLabel(other, level)
+        if (label === structureLabel(item, level) || (item.baseName && item.baseName === other.baseName)) continue
+        alternatives.set(label, other)
+        if (alternatives.size === 3) break
+      }
+    }
+    if (type === 'recognize') {
+      collect(groups.get(item.group))
+      if (alternatives.size < 3) collect(eligible)
+    }
+    const distractors = [...alternatives.values()]
     return {
       id: module + '-' + type + '-' + item.id, module, type, level, target: item.id, item,
       prompt: type === 'recognize' ? 'Jak nazywa się wyróżniona struktura?' : type === 'match' ? 'Przyporządkuj nazwę do struktury.' : 'Wskaż na modelu: ' + structureLabel(item, level),

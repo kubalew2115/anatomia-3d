@@ -33,10 +33,13 @@ Test przeglądarkowy uruchom poleceniem `npm run test:browser` przy włączonym 
 | --- | --- |
 | Kości czaszki | 22 kości. Strony lewe i prawe można wybierać osobno. Zęby stanowią kontekst. |
 | Kości kręgosłupa | 24 kręgi, kości krzyżowa i guziczna oraz 23 krążki. Wybór całego odcinka i izolowanie pojedynczych struktur. |
-| Połączenia kości | Anatomiczny model lewego kolana oraz schematy połączeń ścisłych, przekroju stawu maziowego i ruchu sześciu typów stawów. |
-| Mięśnie szkieletowe | Anatomiczny model mięśni lewego ramienia oraz schematy przyczepów, budowy wewnętrznej, cyklu skracania sarkomeru i pracy antagonistów. |
-| Mięśnie całego ciała | 62 opisane struktury w 12 okolicach. Warstwy powierzchowne, głębokie i opcjonalny szkielet. Model zawiera też siatki kontekstowe otaczających mięśni i kości. |
-| Mięśnie twarzy | 36 opisanych struktur, w tym mięśnie mimiczne i żucia, oraz przełączalna warstwa skóry. |
+| Cały szkielet | 227 pozycji w 22 okolicach, w tym 156 nowych. Wspólne identyfikatory czaszki i kręgosłupa. |
+| Połączenia kości | 18 zestawów regionalnych, powierzchnie szwów czaszki, połączenia ścisłe i sześć ruchomych przykładów stawów na modelach anatomicznych. Przekrój stawu pozostaje schematem. |
+| Mięśnie szkieletowe | Mięśnie lewego ramienia, przyczepy mięśnia dwugłowego i animacja pracy antagonistów. Schematy układu włókien, budowy wewnętrznej i sarkomeru. |
+| Mięśnie całego ciała | 424 opisane struktury w 19 okolicach, w tym 37 współdzielonych z atlasem twarzy. Warstwy powierzchowne, głębokie i opcjonalny szkielet. Model zawiera też siatki kontekstowe otaczających mięśni i kości. |
+| Mięśnie twarzy | 37 opisanych struktur, w tym mięśnie mimiczne i żucia, oraz przełączalna warstwa skóry. |
+
+W modułach całego szkieletu, mięśni ciała i połączeń kości wybór okolicy w nauce przechodzi do quizów z modelem. Poziom łatwy akceptuje obie strony. Oznaczenia L i P odnoszą się do lewej i prawej strony osoby na modelu. Po łacinie odpowiadają im skróty sin. i dex. Spis uzupełnień i ograniczeń zawiera [raport dotyczący modeli](MODELE.md).
 
 Przeciągnięcie jednym palcem lub lewym przyciskiem myszy obraca model. Kółko lub gest szczypania zmienia przybliżenie. Przeciągnięcie dwoma palcami lub prawym przyciskiem myszy przesuwa kamerę. W panelu struktury znajdują się informacje o położeniu, budowie, funkcji i przyczepach. W ustawieniach modelu można zmieniać warstwy i przezroczystość.
 
@@ -70,6 +73,17 @@ Podstawowe modele pochodzą z Écorché, które wykorzystuje BodyParts3D i Z-Ana
 
 Geometria przedstawia jeden referencyjny model dorosłego człowieka. Schematy mają uproszczone proporcje i amplitudy ruchów. Geometria twarzy jest statyczna. Opisy przypisano strukturom edukacyjnym. Siatki kontekstowe służą do orientacji w modelu.
 
-Do odtworzenia GLB użyj `scripts/prepare-models.mjs` z wejściowym `ecorche.meshopt.glb`, następnie `scripts/export-z-anatomy.py` z plikiem `Startup.blend` i opcjonalnym OBJ skóry FJ2810. Skrypty uruchamia się z katalogu projektu. `scripts/extend-models.mjs` integruje wyeksportowaną geometrię z modelami bazowymi. Gotowe pliki GLB w projekcie wystarczają do uruchomienia i wdrożenia aplikacji. Po ponownym eksporcie można wygenerować zoptymalizowane pliki poleceniem `node scripts/optimize-models.mjs public/models optimized-models`. Skrypt kompresuje siatki przez Meshopt i upraszcza duże siatki kontekstowe w modelu całego ciała. Zachowuje liczbę trójkątów struktur używanych w atlasie i quizach.
+Do odtworzenia bazowych GLB użyj `scripts/prepare-models.mjs` z wejściowym `ecorche.meshopt.glb`, następnie `scripts/export-z-anatomy.py` z plikiem `Startup.blend` i opcjonalnym OBJ skóry FJ2810. Skrypty uruchamia się z katalogu projektu. `scripts/extend-models.mjs` integruje wyeksportowaną geometrię z modelami bazowymi. Gotowe pliki GLB w projekcie wystarczają do uruchomienia i wdrożenia aplikacji. Po ponownym eksporcie można wygenerować zoptymalizowane pliki poleceniem `node scripts/optimize-models.mjs public/models optimized-models`. Skrypt kompresuje siatki przez Meshopt i upraszcza duże siatki kontekstowe w modelu całego ciała. Zachowuje liczbę trójkątów struktur używanych w atlasie i quizach.
+
+Przed generowaniem rozszerzenia zachowaj bazowy manifest po `extend-models.mjs` i bazowe, zoptymalizowane pliki ciała, kolana i twarzy poza katalogiem publicznym. Użyj tego samego wydania Startup.blend. Poniższe polecenia zapisują finalne GLB i manifest. Skrypt wymaga bazowych danych sprzed rozszerzenia.
+
+```sh
+blender -b --factory-startup --disable-autoexec scripts/Startup.blend -P scripts/export-z-anatomy.py -- --atlas scripts/z-geometry.json
+node scripts/build-atlas.mjs base/models.generated.json base/cialo.glb scripts/z-geometry.json base/kolano.glb base/twarz.glb
+node scripts/build-examples.mjs
+blender -b --factory-startup --disable-autoexec scripts/Startup.blend -P scripts/export-z-anatomy.py -- --examples scripts/example-keys.json scripts/z-geometry.json
+node scripts/build-examples.mjs scripts/z-geometry.json
+npm run test:models
+```
 
 Przed podmianą plików porównaj geometrię i identyfikatory poleceniem `npm run test:models -- optimized-models public/models`.

@@ -8,6 +8,16 @@ const pairs = (module, id, prompt, entries, explanation) =>
   ({ module, id, prompt, pairs: entries, answer: entries.map((_, index) => String(index)), explanation, type: 'pairs', level: 1 })
 
 export const theory = [
+  single('szkielet', 'sk-hyoid', 'Która kość nie łączy się stawowo z inną kością?', ['Gnykowa', 'Skokowa', 'Łokciowa', 'Łopatka'], 0, 'Kość gnykową utrzymują mięśnie i więzadła.'),
+  single('szkielet', 'sk-ribs', 'Które żebra są wolne?', ['I–VII', 'VIII–X', 'XI–XII', 'III–V'], 2, 'Ich przednie końce nie łączą się z mostkiem.'),
+  single('szkielet', 'sk-wrist', 'Ile kości tworzy nadgarstek jednej ręki?', ['5', '7', '8', '14'], 2, 'Dwa szeregi po cztery kości.'),
+  single('szkielet', 'sk-tarsus', 'Która kość stępu łączy się z piszczelą?', ['Piętowa', 'Skokowa', 'Łódkowata', 'Sześcienna'], 1, 'Bloczek kości skokowej wchodzi w widełki podudzia.'),
+  multi('szkielet', 'sk-pelvis', 'Które kości zrastają się w kość miedniczną?', ['Biodrowa', 'Kulszowa', 'Łonowa', 'Krzyżowa'], [0, 1, 2], 'Trzy części łączą się w okolicy panewki.'),
+  tf('szkielet', 'sk-thumb', 'Kciuk i paluch mają po dwa paliczki.', true, 'W obu brak paliczka środkowego.'),
+  single('polaczenia', 'jt-suture', 'Który szew łączy kości ciemieniowe?', ['Wieńcowy', 'Strzałkowy', 'Węgłowy', 'Łuskowy'], 1, 'Szew strzałkowy (sutura sagittalis) biegnie między kośćmi ciemieniowymi.'),
+  pairs('polaczenia', 'jt-skull', 'Dopasuj szwy czaszki do kości.', [['Wieńcowy (sutura coronalis)', 'Czołowa i ciemieniowe'], ['Węgłowy (sutura lambdoidea)', 'Potyliczna i ciemieniowe'], ['Łuskowy (sutura squamosa)', 'Skroniowa i ciemieniowa']], 'Szwy należą do połączeń włóknistych.'),
+  single('cialo', 'body-breath', 'Który mięsień obniża swoje kopuły podczas wdechu?', ['Przepona', 'Zębaty przedni', 'Piersiowy mniejszy', 'Prosty brzucha'], 0, 'Skurcz przepony zwiększa objętość klatki piersiowej.'),
+  single('cialo', 'body-thigh', 'Który mięsień należy do tylnej grupy uda?', ['Smukły', 'Półścięgnisty', 'Krawiecki', 'Obszerny boczny'], 1, 'Mięsień półścięgnisty prostuje biodro i zgina kolano.'),
   single('czaszka', 'sk-count', 'Ile kości liczy czaszka osoby dorosłej bez kosteczek słuchowych?', ['14', '20', '22', '28'], 2, 'Mózgoczaszka ma 8 kości, a twarzoczaszka 14.'),
   single('czaszka', 'sk-orbit', 'Która kość jest podstawowym składnikiem górnej ściany oczodołu?', ['Czołowa', 'Potyliczna', 'Nosowa', 'Żuchwa'], 0, 'Część oczodołowa kości czołowej tworzy większość sklepienia oczodołu.'),
   single('czaszka', 'sk-sella', 'W której kości znajduje się siodło tureckie?', ['Sitowej', 'Klinowej', 'Potylicznej', 'Jarzmowej'], 1, 'Siodło tureckie znajduje się na górnej powierzchni trzonu kości klinowej.', 1),

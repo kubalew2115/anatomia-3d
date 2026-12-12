@@ -40,7 +40,17 @@ try {
     const response = await page.request.get(url.href)
     assert.equal(response.headers()['content-type'], 'image/png')
   }
-  assert.equal(await page.locator('.module-card').count(), 6)
+  assert.equal(await page.locator('.module-card').count(), 7)
+  const menu = page.locator('#atlas-menu')
+  const trigger = page.locator('.landing-nav button')
+  await trigger.focus()
+  await page.keyboard.press('Enter')
+  await menu.waitFor()
+  assert.equal(await menu.locator('.atlas-links a').count(), 7)
+  await page.keyboard.press('Escape')
+  await menu.waitFor({state:'hidden'})
+  assert.ok(await trigger.evaluate(button => button === document.activeElement))
+  await page.waitForFunction(() => [...document.querySelectorAll('.module-card img')].every(img => img.naturalWidth > 0))
   await page.locator('.specimen-skull img').waitFor()
   assert.equal(await page.locator('.specimen-skull img').evaluate((img) => img.complete && img.naturalWidth > 0), true)
   assert.equal(await page.locator('.specimen-spine img').evaluate((img) => img.complete && img.naturalWidth > 0), true)
@@ -133,7 +143,10 @@ try {
   if (output) await touch.screenshot({ path: join(output, 'mobile-home.png') })
   await touch.locator('.mobile-nav').getByRole('link', { name: 'Moduły' }).tap()
   await touch.waitForFunction(() => scrollY > 80 && document.querySelector('#moduly').getBoundingClientRect().top < innerHeight / 2)
-  await touch.goto(new URL('#polaczenia', base).href)
+  await touch.evaluate(() => window.scrollTo({top:0, behavior:'instant'}))
+  await touch.getByRole('button',{name:'Wybierz moduł'}).tap()
+  await touch.locator('#atlas-menu').getByRole('link',{name:'Połączenia kości'}).tap()
+  await touch.locator('#atlas-menu').waitFor({state:'hidden'})
   await touch.getByRole('heading', { name: 'Połączenia kości', exact: true }).waitFor()
   const mobileTheme = touch.getByRole('switch', { name: 'Ciemny motyw' })
   await mobileTheme.tap()
@@ -142,11 +155,11 @@ try {
   assert.equal(await touch.locator('html').getAttribute('data-theme'), 'light')
   await touch.locator('.mobile-nav').waitFor()
   assert.equal(await touch.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true)
-  await touch.getByLabel('Schemat').selectOption('Zawiasowy')
+  await touch.getByLabel('Model lub schemat').selectOption('Zawiasowy')
   await touch.getByRole('button', { name: 'Pokaż ruch' }).tap()
   await touch.getByRole('button', { name: 'Zatrzymaj ruch' }).waitFor()
   if (output) await touch.screenshot({ path: join(output, 'mobile.png'), fullPage: true })
-  await touch.getByLabel('Schemat').selectOption('Staw kolanowy · model anatomiczny')
+  await touch.getByLabel('Model lub schemat').selectOption('Staw kolanowy · model anatomiczny')
   await touch.locator('.structure-list button').getByText('Rzepka').tap()
   await touch.locator('.structure-detail h2').getByText('Rzepka').waitFor()
   await touch.getByRole('tab', { name: 'Przyporządkuj' }).tap()
@@ -193,6 +206,57 @@ try {
   }
   await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
   await item.waitFor({ state: 'detached' })
+  for (const [module, region, expected] of [
+    ['szkielet', 'Klatka piersiowa', 'Mostek'],
+    ['cialo', 'Przepona', 'Przepona'],
+    ['polaczenia', 'Staw biodrowy', 'Torebka stawu biodrowego'],
+    ['szkieletowe', 'Budowa mięśnia', 'Ścięgno'],
+    ['polaczenia', 'Szwy sklepienia czaszki', 'Szew wieńcowy'],
+  ]) {
+    await page.goto(new URL('#' + module, base).href)
+    const filter = page.locator('.region-filter select')
+    await filter.waitFor()
+    const ready = async () => {
+      await page.locator('.viewer canvas').waitFor()
+      await page.getByText('Wczytywanie modelu…').waitFor({ state: 'hidden' })
+      assert.equal(await page.locator('.viewer-message:visible').count(), 0)
+    }
+    await ready()
+    if (output) await page.screenshot({path:join(output, module+'.png')})
+    await filter.selectOption(region)
+    await ready()
+    if (module === 'szkieletowe') {
+      const canvas = page.locator('.viewer canvas')
+      const rest = await canvas.screenshot()
+      await page.getByText('Pokaż ruch', {exact:true}).click()
+      await page.waitForTimeout(750)
+      assert.ok(!rest.equals(await canvas.screenshot()), 'Elbow motion')
+      await page.getByText('Zatrzymaj ruch', {exact:true}).click()
+    }
+    if (module === 'polaczenia' || module === 'szkieletowe') {
+      await page.locator('.structure-list').getByText(expected,{exact:true}).click()
+    } else {
+      const canvas = page.locator('.viewer canvas')
+      await canvas.scrollIntoViewIfNeeded()
+      const box = await canvas.boundingBox()
+      for (const y of [.5,.4,.6,.35,.65]) {
+        await page.mouse.click(box.x+box.width/2,box.y+box.height*y)
+        if (await page.locator('.structure-detail').count()) break
+      }
+    }
+    await page.locator('.structure-detail h2').getByText(expected,{exact:true}).waitFor({timeout:5000})
+    if (output) await page.screenshot({path:join(output, module+'-region.png')})
+    await page.getByRole('tab', {name:'Rozpoznaj'}).click()
+    assert.equal(await page.getByLabel('Obszar').inputValue(), region)
+    await page.getByRole('button', {name:'Rozpocznij'}).click()
+    await ready()
+    assert.equal(await page.locator('.quiz-options button').count(),4)
+    if (module === 'szkielet' || module === 'cialo') {
+      await page.locator('.quiz-options').getByText(expected,{exact:true}).click()
+      await page.getByRole('button',{name:'Sprawdź odpowiedź'}).click()
+      await page.locator('.feedback.correct').waitFor()
+    }
+  }
   assert.deepEqual(errors, [])
   console.log('Desktop, iPhone/Android emulation, WebGL selection, drag and drop, exams, persistence and offline passed.')
 } finally {

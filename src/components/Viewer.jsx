@@ -1,7 +1,7 @@
-import { Canvas, useThree } from '@react-three/fiber'
+import { Canvas, useFrame, useThree } from '@react-three/fiber'
 import { OrbitControls, useGLTF } from '@react-three/drei'
 import { Component, Suspense, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
-import { Box3, Raycaster, Vector2, Vector3 } from 'three'
+import { Box3, Group, Raycaster, Vector2, Vector3 } from 'three'
 import { ChevronDown, Crosshair, Expand, Focus, Layers3, LoaderCircle, Maximize, Minus, Move, Plus, RotateCcw, ScanLine } from 'lucide-react'
 import Diagram from './Diagram.jsx'
 
@@ -48,13 +48,40 @@ function updateModel(meshes, showNode, state) {
       mat.needsUpdate = true
     }
     mat.depthWrite = !transparent
+    // Tiny attachment patches lie flush with the bone, beneath the tendon.
+    if (structureId === 'origin' || structureId === 'insertion') {
+      mesh.renderOrder = 2
+      mat.depthTest = false
+    }
   }
 }
 
-function Model({ file, showNode, state }) {
+const forearmAxis = new Vector3(-.005, .223, -.045).normalize()
+
+function positionStudy(pivot, muscles, motion, time) {
+  const phase = (1 - Math.cos(time * 1.65)) / 2
+  const swing = Math.sin(time * 1.65)
+  switch (motion) {
+    case 'hinge': pivot.rotation.x = -1.12 * phase; break
+    case 'pivot': pivot.quaternion.setFromAxisAngle(forearmAxis, -1.42 * phase); break
+    case 'ball': pivot.rotation.set(-.42 * swing, -.27 * swing, .64 * phase); break
+    case 'saddle': pivot.rotation.set(-.27 * swing, -.22 * phase, .32 * phase); break
+    case 'ellipsoid': pivot.rotation.set(.36 * swing, 0, .22 * Math.sin(time * 1.1)); break
+    case 'plane': pivot.position.y = .95 * swing; break
+    case 'biceps':
+    case 'antagonists':
+      pivot.rotation.x = -1.05 * phase
+      for (const mesh of muscles) {
+        const weights = mesh.morphTargetInfluences
+        for (let i=0; i<weights.length; i++) weights[i] = Math.max(0, 1 - Math.abs(phase * weights.length - i - 1))
+      }
+  }
+}
+
+function Model({ file, showNode, state, animate }) {
   const { scene } = useGLTF(file, false, true)
   const invalidate = useThree((store) => store.invalidate)
-  const { model, meshes, base } = useMemo(() => {
+  const { model, meshes, base, pivot, muscles, motion } = useMemo(() => {
     const copy = scene.clone(true)
     const found = []
     copy.traverse((node) => {
@@ -62,9 +89,29 @@ function Model({ file, showNode, state }) {
       node.material = node.material.clone()
       found.push(node)
     })
-    const context = new Box3().setFromObject(copy)
-    return { model: copy, meshes: found, base: context }
+    const pivot = new Group()
+    const moving = found.filter(node => node.userData.motion)
+    const motion = moving[0]?.userData.motion
+    if (motion) {
+      copy.add(pivot)
+      for (const node of moving) pivot.add(node)
+    }
+    const muscles = found.filter(node => node.userData.deform)
+    const base = new Box3().setFromObject(copy, true)
+    return { model: copy, meshes: found, base, pivot, muscles, motion }
   }, [scene])
+  const elapsed = useRef(0)
+  useFrame((_, delta) => {
+    if (!motion || !animate) return
+    elapsed.current += Math.min(delta, .05)
+    positionStudy(pivot, muscles, motion, elapsed.current)
+  })
+  useLayoutEffect(() => {
+    if (!animate && motion) {
+      elapsed.current = 0
+      positionStudy(pivot, muscles, motion, 0)
+    }
+  }, [animate, motion, muscles, pivot])
   useLayoutEffect(() => {
     updateModel(meshes, showNode, state)
     invalidate()
@@ -98,7 +145,8 @@ function Interaction({ root, command, bridgeRef, dragBridge, onPick }) {
       root.current.traverseVisible((node) => {
         if (node.isMesh && node.userData.structureId && !node.userData.context) candidates.push(node)
       })
-      const intersection = raycaster.intersectObjects(candidates, false)[0]
+      const hits = raycaster.intersectObjects(candidates, false)
+      const intersection = hits.find(hit => hit.object.renderOrder === 2) ?? hits[0]
       return intersection?.object.userData.structureId ?? null
     }
     if (bridgeRef) bridgeRef.current = pick
@@ -137,7 +185,11 @@ function Interaction({ root, command, bridgeRef, dragBridge, onPick }) {
   useLayoutEffect(() => {
     const orbit = controls.current
     if (!orbit || !root.current) return
-    const { view, action, isolate, tag } = command
+    const { view, action, isolate, tag, group } = command
+    const arm = ['Budowa mięśnia', 'Antagoniści'].includes(group)
+    const skull = ['Szew czaszki', 'Szwy sklepienia czaszki'].includes(group)
+    const fitContext = arm || skull || ['Więzozrost','Chrząstkozrost','Mięśnie ramienia · model anatomiczny'].includes(group)
+    const focus = isolate && (!fitContext || isolate !== group && isolate !== true)
     const newCommand = previousCommand.current !== tag
     previousCommand.current = tag
     if (newCommand && (action === 'in' || action === 'out')) {
@@ -152,7 +204,11 @@ function Interaction({ root, command, bridgeRef, dragBridge, onPick }) {
     root.current.updateWorldMatrix(true, true)
     const bounds = new Box3()
     root.current.traverseVisible((node) => {
-      if (!node.isMesh || (isolate && node.userData.context)) return
+      if (!node.isMesh || (focus && node.userData.context)) return
+      if (node.morphTargetInfluences) {
+        bounds.expandByObject(node, true)
+        return
+      }
       if (!node.geometry.boundingBox) node.geometry.computeBoundingBox()
       bounds.union(node.geometry.boundingBox.clone().applyMatrix4(node.matrixWorld))
     })
@@ -168,7 +224,9 @@ function Interaction({ root, command, bridgeRef, dragBridge, onPick }) {
     const depth = sideView ? dimensions.x : verticalView ? dimensions.y : dimensions.z
     const distance = Math.max(height / (vertical * 2), width / (horizontal * 2), dimensions.length() * 0.23) * 1.24 + depth * 0.38
     orbit.target.copy(center)
-    camera.position.copy(center).addScaledVector(new Vector3(...axes[view]).normalize(), Math.max(0.34, distance))
+    const direction = view !== 'Domyślny' ? axes[view] : skull ? [.12,1,.28] : arm ? [1,.11,.85] : axes[view]
+    const margin = arm && !focus ? 1.04 : skull ? 1.1 : 1
+    camera.position.copy(center).addScaledVector(new Vector3(...direction).normalize(), Math.max(0.34, distance * margin))
     orbit.update()
     invalidate()
   }, [camera, command, invalidate, root, size.width, size.height])
@@ -184,7 +242,7 @@ function Scene({ module, file, command, state, showNode, group, animate, bridge,
     <directionalLight position={[-3, 1, 1]} intensity={1.25} color="#c8bcff" />
     <directionalLight position={[1, 3, -5]} intensity={2.3} color="#a7baff" />
     <group ref={root}>
-      {file ? <Model file={file} showNode={showNode} state={state} /> : <Diagram module={module} group={group} state={state} animate={animate} />}
+      {file ? <Model animate={animate} file={file} showNode={showNode} state={state} /> : <Diagram module={module} group={group} state={state} animate={animate} />}
     </group>
     <Interaction root={root} command={command} bridgeRef={bridge} dragBridge={dragBridge} onPick={onPick} />
   </>

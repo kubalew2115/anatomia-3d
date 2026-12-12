@@ -4,6 +4,7 @@ import Viewer from './LazyViewer.jsx'
 import { assetUrl } from '../asset-url.js'
 import { catalog, modelFile } from '../data/catalog.js'
 import { searchKey, levels, modes } from '../data/modules.js'
+import { examples } from '../data/examples.js'
 import { MatchQuiz, QuestionSession } from './Sessions.jsx'
 import { questionPool, shuffle } from '../data/quiz.js'
 
@@ -65,10 +66,9 @@ function InfoPanel({ selected, hidden, isolate, onHide, onIsolate, onClear, item
   </aside>
 }
 
-function Learn({ module, onInspect }) {
+function Learn({ module, onInspect, group, setGroup }) {
   const entry = catalog[module.id]
   const groups = useMemo(() => [...new Set(entry.items.map((item) => item.group))], [entry])
-  const [group, setGroup] = useState(entry.file ? '' : entry.defaultGroup)
   const [selected, setSelected] = useState(null)
   const [hidden, setHidden] = useState(new Set())
   const [isolate, setIsolate] = useState('')
@@ -83,8 +83,9 @@ function Learn({ module, onInspect }) {
 
   const selectedItem = entry.items.find((item) => item.id === selected)
   const usableGroup = group || groups[0]
-  const file = modelFile(entry, usableGroup)
+  const file = modelFile(entry, bones ? '' : group)
   const groupIds = useMemo(() => new Set(entry.items.filter((item) => item.group === group).map((item) => item.id)), [entry.items, group])
+  const example = examples[module.id]?.[usableGroup]?.[1]
   const canAnimate = module.id === 'polaczenia' ? ['Zawiasowy', 'Obrotowy', 'Kulisty', 'Siodełkowy', 'Elipsoidalny', 'Płaski'].includes(usableGroup) : ['Budowa mięśnia', 'Sarkomer', 'Antagoniści'].includes(usableGroup)
   const visible = (id) => (!isolate || id === isolate) && !hidden.has(id)
   const showNode = (data) => {
@@ -99,7 +100,10 @@ function Learn({ module, onInspect }) {
     if (!item) return
     setSelected(id)
     onInspect(module.id, id)
-    if (fromList && (!entry.file || group && group !== item.group)) setGroup(item.group)
+    if (fromList && (!entry.file || group && group !== item.group)) {
+      setGroup(item.group)
+      setOffline('')
+    }
     if (fromList && isolate) setIsolate(id)
     if (fromList && item.deep) {
       setDeep(true)
@@ -107,7 +111,7 @@ function Learn({ module, onInspect }) {
     } else if (fromList) setSurface(true)
     if (fromList && hidden.has(id)) setHidden((previous) => new Set([...previous].filter((part) => part !== id)))
   }
-  const changeGroup = (next) => { setIsolate(''); setSelected(null); setGroup(next); setAnimate(false); setOffline('') }
+  const changeGroup = (next) => { setIsolate(''); setSelected(null); setGroup(next); setSurface(true); setDeep(true); setAnimate(false); setOffline('') }
   const reset = () => {
     setGroup(entry.file ? '' : entry.defaultGroup)
     setHidden(new Set())
@@ -153,7 +157,7 @@ function Learn({ module, onInspect }) {
       <label><input type="checkbox" checked={surface} onChange={(e) => setSurface(e.target.checked)} /> Warstwa powierzchowna</label>
       <label><input type="checkbox" checked={deep} onChange={(e) => setDeep(e.target.checked)} /> Warstwa głęboka</label>
     </>}
-    {module.id === 'cialo' && <label><input type="checkbox" checked={bones} onChange={(e) => setBones(e.target.checked)} /> Szkielet</label>}
+    {module.id === 'cialo' && <label><input type="checkbox" checked={bones} onChange={(e) => { setBones(e.target.checked); setOffline('') }} /> Szkielet</label>}
     {entry.skin && <label><input type="checkbox" checked={skin} onChange={(e) => setSkin(e.target.checked)} /> Skóra</label>}
     <label className="slider-label"><span>Przezroczystość</span><input type="range" min="0.15" max="1" step="0.05" value={opacity} onChange={(e) => setOpacity(Number(e.target.value))} /></label>
     {!!hidden.size && <button className="button small" onClick={() => setHidden(new Set())}>Pokaż ukryte</button>}
@@ -162,7 +166,7 @@ function Learn({ module, onInspect }) {
   return <div className="workspace-grid">
     <div className="workspace-main">
       <div className="viewer-toolbar">
-        <label className="region-filter">{entry.file ? 'Obszar' : 'Schemat'} <select value={entry.file ? group : usableGroup} onChange={(e) => changeGroup(e.target.value)}>
+        <label className="region-filter">{entry.file ? 'Obszar' : 'Model lub schemat'} <select value={entry.file ? group : usableGroup} onChange={(e) => changeGroup(e.target.value)}>
           {entry.file && <option value="">Wszystkie struktury</option>}
           {groups.map((name) => <option key={name}>{name}</option>)}
         </select></label>
@@ -170,7 +174,7 @@ function Learn({ module, onInspect }) {
       </div>
       <Viewer key={file ?? module.id} module={module.id} file={file} group={usableGroup} state={{ active: selected, visible, opacity }} isolate={isolate || group} showNode={showNode}
         animate={animate && canAnimate} tools={layers} onPick={choose} onReset={reset} title={module.title} />
-      {file ? <div className="model-meta"><a href={assetUrl('models/ATTRIBUTION.md')} target="_blank" rel="noreferrer">Źródła i licencje modeli</a><button className="text-button" onClick={saveOffline}><ArrowDownToLine size={14} />{offline || 'Zapisz offline'}</button></div> :
+      {file ? <div className="model-meta">{example && <span>{example}{canAnimate ? ' · Ruch poglądowy' : ''}</span>}<a href={assetUrl('models/ATTRIBUTION.md')} target="_blank" rel="noreferrer">Źródła i licencje modeli</a><button className="text-button" onClick={saveOffline}><ArrowDownToLine size={14} />{offline || 'Zapisz offline'}</button></div> :
         <p className="model-meta">Schemat edukacyjny. Proporcje i amplitudy ruchu są uproszczone.</p>}
       {!!entry.missing?.length && <details className="missing"><summary>Zakres modelu · brakujące struktury ({entry.missing.length})</summary><p>{entry.missing.join(', ')}.</p></details>}
     </div>
@@ -197,23 +201,30 @@ export default function Learning({ module, back, onComplete, onInspect, onStudy,
   const [questions, setQuestions] = useState([])
   useStudy(module.id, onStudy)
   const entry = catalog[module.id]
+  const [group, setGroup] = useState(entry.file ? '' : entry.defaultGroup)
+  const regional = entry.include || !!examples[module.id]
+  const [quizGroup, setQuizGroup] = useState('')
+  const region = regional && mode !== 'theory' ? quizGroup : ''
+  const items = region ? entry.items.filter(item => item.group === region) : entry.items
+  const minimum = Math.min(...items.map(item => item.level ?? 0))
+  const difficulty = Math.max(level, minimum)
   function start() {
-    if (mode !== 'match') setQuestions(shuffle(questionPool(module.id, mode, level, entry.items)).slice(0, mode === 'theory' ? 12 : 8))
+    if (mode !== 'match') setQuestions(shuffle(questionPool(module.id, mode, difficulty, entry.items, region)).slice(0, mode === 'theory' ? 12 : 8))
     setRun((previous) => previous + 1)
     setRunning(true)
   }
 
   function complete(results, seconds) {
-    onComplete({ modules: [module.id], mode, level, results, seconds })
+    onComplete({ modules: [module.id], mode, level: difficulty, results, seconds })
   }
 
   return <div className="content-inner">
     <button className="breadcrumb" onClick={back}><ArrowLeft size={15} /> Moduły <ChevronRight size={13} /> <span>{module.title}</span></button>
     <div className="page-heading"><div><h1>{module.title}</h1><p>{module.description}</p></div></div>
     <div className="mode-tabs" role="tablist" aria-label="Tryb modułu">
-      {modes.map((item) => <button role="tab" aria-selected={mode === item.id} className={mode === item.id ? 'active' : ''} key={item.id} onClick={() => { setMode(item.id); setRunning(false) }}>{item.title}</button>)}
+      {modes.map((item) => <button role="tab" aria-selected={mode === item.id} className={mode === item.id ? 'active' : ''} key={item.id} onClick={() => { if (mode === 'learn') setQuizGroup(group ?? ''); setMode(item.id); setRunning(false) }}>{item.title}</button>)}
     </div>
-    {mode === 'learn' ? <Learn module={module} onInspect={onInspect} /> : !running ? <section className="session-intro panel">
+    {mode === 'learn' ? <Learn group={group} setGroup={setGroup} module={module} onInspect={onInspect} /> : !running ? <section className="session-intro panel">
       <div className="info-icon"><Crosshair size={22} /></div><h2>{modes.find((item) => item.id === mode).title}</h2>
       <p>{{
         match: 'Wybierz nazwę i kliknij właściwy element. Możesz też przeciągnąć nazwę bezpośrednio na model.',
@@ -221,9 +232,13 @@ export default function Learning({ module, back, onComplete, onInspect, onStudy,
         recognize: 'Rozpoznaj wyróżnioną strukturę. Wybierz odpowiedź lub wpisz nazwę.',
         theory: 'Sprawdź budowę, położenie i działanie struktur.',
       }[mode]}</p>
-      <label>Poziom trudności <select value={level} onChange={(event) => setLevel(Number(event.target.value))}>{levels.map((text, i) => <option key={text} value={i}>{text}</option>)}</select></label>
+      {regional && mode !== 'theory' && <label>Obszar <select value={region} onChange={event => setQuizGroup(event.target.value)}>
+        <option value="">Wszystkie struktury</option>
+        {[...new Set(entry.items.map(item => item.group))].map(name => <option key={name}>{name}</option>)}
+      </select></label>}
+      <label>Poziom trudności <select value={difficulty} onChange={(event) => setLevel(Number(event.target.value))}>{levels.map((text, i) => <option key={text} value={i} disabled={i < minimum}>{text}</option>)}</select></label>
       <button className="button primary" onClick={start}>Rozpocznij <ArrowRight size={16} /></button>
-    </section> : mode === 'match' ? <MatchQuiz key={run} module={module} entry={entry} level={level} onComplete={complete} onRestart={start} /> :
+    </section> : mode === 'match' ? <MatchQuiz key={run} module={module} entry={{ ...entry, items }} level={difficulty} onComplete={complete} onRestart={start} /> :
       <QuestionSession key={run} questions={questions} onComplete={complete} onRestart={start} />}
   </div>
 }
