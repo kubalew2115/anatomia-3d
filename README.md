@@ -11,6 +11,8 @@
 
 ---
 
+[![Uruchom aplikację](https://img.shields.io/badge/Uruchom_aplikację-238636?style=for-the-badge)](https://kubalew2115.github.io/anatomia-3d/)
+
 ## O projekcie
 
 Anatomia 3D to polskojęzyczna aplikacja edukacyjna umożliwiająca naukę anatomii człowieka za pomocą interaktywnych modeli trójwymiarowych.
